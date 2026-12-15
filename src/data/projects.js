@@ -1,6 +1,7 @@
 const projects = [
   {
     slug: "apple-insights",
+    category: "Interaktiv årsopsummering",
     title: "Apple Insights",
     year: "2026",
     summary:
@@ -20,6 +21,7 @@ const projects = [
       },
     ],
     image: `${import.meta.env.BASE_URL}apple-insights-start-screen-mockup.jpg`,
+    galleryImage: `${import.meta.env.BASE_URL}apple-insights-home-settings-mockup.jpg`,
     detailImages: [
       `${import.meta.env.BASE_URL}apple-insights-start-screen-mockup.jpg`,
       `${import.meta.env.BASE_URL}apple-insights-home-settings-mockup.jpg`,
@@ -32,6 +34,7 @@ const projects = [
   },
   {
     slug: "la-rouge-doccasion",
+    category: "Visuel identitet og webshop",
     title: "La Rouge / d'occasion",
     year: "2026",
     summary: "Secondhand subbrand for La Rouge.",
@@ -109,6 +112,7 @@ const projects = [
   },
   {
     slug: "vuuh",
+    category: "Onboarding i Shopify",
     title: "Vuuh",
     year: "2026",
     summary: "Optimering af onboadring for Shopify applikationen Vuuh.",
@@ -179,6 +183,7 @@ const projects = [
   },
   {
     slug: "mellemrum",
+    category: "UX og tilgængelighed",
     title: "Mellemrum",
     year: "2026",
     summary:
@@ -282,6 +287,7 @@ const projects = [
   },
   {
     slug: "hoomie",
+    category: "Webapp til bofæller",
     title: "Hoomie",
     year: "2026",
     summary:
@@ -317,6 +323,7 @@ const projects = [
   },
   {
     slug: "wanted-archives",
+    category: "Webshop til tøj og accessories",
     title: "Wanted Archives",
     year: "2026",
     summary: "Tøj webshop.",
@@ -331,6 +338,7 @@ const projects = [
       "JavaScript",
     ],
     image: `${import.meta.env.BASE_URL}wanted-mockup.jpg`,
+    galleryImage: `${import.meta.env.BASE_URL}wanted-product-page-mockup.jpg`,
     detailImages: [
       `${import.meta.env.BASE_URL}wanted-mockup.jpg`,
       `${import.meta.env.BASE_URL}wanted-product-page-mockup.jpg`,
@@ -350,7 +358,8 @@ const projects = [
   },
   {
     slug: "to-oel",
-    title: "To Øl - Etiketter/labels",
+    category: "Etiketdesign",
+    title: "To Øl",
     year: "2026",
     summary: "Etiketter design til To Øl.",
     description:
@@ -367,6 +376,7 @@ const projects = [
   },
   {
     slug: "merkur",
+    category: "Logo og visuel identitet",
     title: "Merkur Andelskasse",
     year: "2026",
     summary: "Redesign af Merkur Andelskasses logo og visuelle identitet.",

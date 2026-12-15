@@ -1,0 +1,334 @@
+.work-toolbar,
+.work-toolbar div {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.25rem, 3vw, 4rem);
+}
+
+.cover {
+  position: relative;
+  isolation: isolate;
+  height: clamp(44vw, 79svh, 55vw);
+}
+
+.cover h1 {
+  margin: 0;
+  color: inherit;
+  font: 400 14.2vw/.88 var(--display);
+  letter-spacing: -.049em;
+  pointer-events: none;
+}
+
+.cover h1 span {
+  position: absolute;
+  z-index: 2;
+  top: 2%;
+  left: -.04em;
+}
+
+.cover h1 span:last-child {
+  inset: auto 0 6% auto;
+  font-size: 12.1vw;
+}
+
+.cover .portrait {
+  position: absolute;
+  overflow: hidden;
+  left: 35%;
+  top: 15%;
+  width: 30%;
+  height: 68%;
+  background: linear-gradient(140deg, #555450, #222224 80%);
+}
+
+.cover .portrait::after {
+  content: "";
+  position: absolute;
+  inset: 72% 0 0;
+  background: linear-gradient(transparent, rgb(0 0 0 / 65%));
+}
+
+.cover .portrait img {
+  position: absolute;
+  max-width: none;
+  height: 141%;
+  min-width: 100%;
+  object-fit: cover;
+  left: 50%;
+  top: -24%;
+  translate: -50% 0;
+  filter: grayscale(1) contrast(1.25) brightness(.78);
+}
+
+.cover p {
+  position: absolute;
+  margin: 0;
+  bottom: 9%;
+  color: inherit;
+  line-height: 1.45;
+}
+
+.work-toolbar,
+.lookbook footer {
+  border-top: 1px solid var(--rule);
+}
+
+.work-toolbar {
+  justify-content: space-between;
+  padding: 1.2rem 0;
+}
+
+.work-toolbar h2 {
+  font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  margin: 0;
+}
+
+.work-toolbar button {
+  background: transparent;
+  color: #a4a39e;
+  border: none;
+  text-transform: inherit;
+  letter-spacing: inherit;
+  min-height: 44px;
+  padding: 0;
+  cursor: pointer;
+}
+
+.work-toolbar button[aria-pressed="true"] {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: .4em;
+}
+
+.case-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: clamp(2.5rem, 5vw, 6rem) 1.6vw;
+  align-items: start;
+}
+
+.case-link {
+  display: grid;
+  align-items: center;
+  gap: .85rem;
+  grid-template-columns: 1fr auto;
+}
+
+.case-grid .case-link {
+  grid-column: span 5;
+}
+
+.case-grid .case-link:is(:nth-child(4n + 1), :nth-child(4n)) {
+  grid-column: span 7;
+}
+
+.case-photo {
+  overflow: hidden;
+  background: #deddd9;
+  aspect-ratio: 4 / 3;
+}
+
+.case-grid .case-photo {
+  position: relative;
+  grid-column: 1 / -1;
+  aspect-ratio: auto;
+  height: 33vw;
+}
+
+.case-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Frame details of the original mockups in the gallery only. */
+.case-grid :is(
+  [data-project="la-rouge-doccasion"],
+  [data-project="mellemrum"],
+  [data-project="wanted-archives"]
+) img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  max-width: none;
+  height: auto;
+  aspect-ratio: 4 / 3;
+}
+
+.case-grid [data-project="la-rouge-doccasion"] img {
+  width: 244%;
+  translate: -48.7% -44%;
+}
+
+.case-grid [data-project="mellemrum"] img {
+  width: 290%;
+  translate: -48.7% -40.5%;
+}
+
+.case-grid [data-project="wanted-archives"] img {
+  width: 455%;
+  translate: -32% -40.2%;
+}
+
+.case-photo[data-project="to-oel"] {
+  background: #f6f6f6;
+}
+
+.case-photo[data-project="to-oel"] img {
+  object-fit: contain;
+}
+
+.case-link h3 {
+  margin: 0;
+  font: 500 clamp(1rem, 1.5vw, 1.65rem)/1.1 var(--text-font);
+  color: inherit;
+  letter-spacing: -.025em;
+  text-transform: none;
+}
+
+.case-grid h3 {
+  font-size: clamp(1.25rem, 1.85vw, 2rem);
+}
+
+.case-caption {
+  display: grid;
+  gap: .35rem;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.case-caption span {
+  font-size: clamp(.85rem, 1vw, 1rem);
+  color: #aaa9a4;
+}
+
+.case-link svg {
+  font-size: 1.35em;
+}
+
+.case-list .case-link {
+  grid-template-columns: clamp(60px, 8vw, 96px) 1fr auto;
+  padding: 1rem 0;
+  border-top: 1px solid var(--rule);
+}
+
+@media (min-width: 1100px) {
+  .case-grid .case-caption {
+    grid-template-columns: auto 1fr;
+    align-items: baseline;
+    gap: 1.25vw;
+  }
+}
+
+@media (min-width: 800px) {
+  .case-list .case-caption {
+    grid-template-columns: 1fr 40%;
+    align-items: baseline;
+  }
+}
+
+@media (hover: hover) {
+  .case-photo img {
+    filter: grayscale(1);
+  }
+
+  .case-link:is(:hover, :focus-visible) img {
+    filter: none;
+    transform: scale(1.035);
+  }
+
+  /* Keep the overlapping name on the same rendering layers throughout the zoom. */
+  .cover .portrait img {
+    will-change: transform;
+  }
+
+  .cover .portrait:is(:hover, :focus-visible) img {
+    transform: scale(1.035);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .case-photo img,
+  .cover .portrait img {
+    transition: filter .35s ease, transform .55s ease;
+  }
+}
+
+.lookbook footer {
+  margin-top: clamp(4rem, 8vw, 10rem);
+  padding: 5vw 0 2rem;
+}
+
+.lookbook footer h2 {
+  color: inherit;
+  font: 400 8.5vw/1 var(--display);
+  letter-spacing: -.065em;
+  margin-bottom: 5vw;
+  text-transform: none;
+}
+
+.contact-row {
+  flex-wrap: wrap;
+}
+
+.contact-row a:first-child {
+  font-size: clamp(1rem, 1.7vw, 2rem);
+  letter-spacing: -.025em;
+  text-transform: none;
+  margin-right: auto;
+}
+
+@media (max-width: 700px) {
+  .cover {
+    height: 122vw;
+  }
+
+  .cover h1 {
+    font-size: 20vw;
+  }
+
+  .cover h1 span:last-child {
+    font-size: 12.95vw;
+    bottom: 20%;
+  }
+
+  .cover .portrait {
+    top: 12%;
+    left: 21%;
+    width: 58%;
+    height: 63%;
+  }
+
+  .cover p {
+    bottom: 4%;
+  }
+
+  .case-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .case-grid .case-photo {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .case-grid [data-project="la-rouge-doccasion"] img {
+    translate: -48.7% -42%;
+  }
+
+  .case-grid [data-project="mellemrum"] img {
+    width: 350%;
+  }
+
+  .case-grid [data-project="wanted-archives"] img {
+    translate: -32% -38.5%;
+  }
+
+  .contact-row a:first-child {
+    width: 100%;
+  }
+}

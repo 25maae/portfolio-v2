@@ -1,42 +1,44 @@
-const tools = ["Figma", "GitHub", "HTML", "CSS", "React", "Supabase", "Illustrator", "Photoshop"];
+import LinkArrow from "../components/LinkArrow";
+import portrait from "../images/portraet-about.webp";
+import "./AboutPage.css";
 
-function AboutPage() {
+const tools = ["Figma", "Illustrator", "Photoshop", "HTML", "CSS", "React", "Supabase", "GitHub"];
+
+export default function AboutPage() {
   return (
-    <div className="page about-page">
+    <div className="about-page">
       <section className="about-profile" aria-labelledby="about-heading">
+        <h1 id="about-heading">Om <em>mig</em></h1>
+        <figure className="about-portrait">
+          <div>
+            <img src={portrait} width="1440" height="1545" alt="Martin i sort jakke med armene over kors" />
+          </div>
+          <figcaption>
+            <span>Martin Hammerum Ærensgaard</span>
+            <span>Aarhus, DK</span>
+          </figcaption>
+        </figure>
         <div className="about-copy">
-          <h1 id="about-heading">Hvem er jeg?</h1>
+          <p className="about-intro">Jeg er Martin, 24&nbsp;år, og jeg læser multimediedesign i Aarhus.</p>
           <p>
-            Jeg er Martin, en 24-årig multimediedesign-studerende med hænderne i
-            både design og programmering.
-            Jeg nyder at arbejde med det visuelle samt de tanker, der skaber
-            fantastiske brugeroplevelser, og jeg sætter stor pris på systemer,
-            når det kommer til digitale løsninger. Når jeg først er i gang med
-            et projekt, slipper jeg det sjældent, før detaljerne er på plads.
-            Jeg trives i teams med samarbejde og sparring, men tager også gerne
-            selvstændigt ansvar. Mit arbejde kendetegnes af struktur, sans for
-            detaljer og en drivkraft i at bringe idéer til live.
+            Jeg kan godt lide at have hænderne i både design og kode.
+            Et layout kan se godt ud i Figma, men hvordan føles det
+            at bruge på en telefon?
           </p>
-        </div>
-        <div className="about-portrait">
-          <img src={`${import.meta.env.BASE_URL}portraet-about.jpg`}
-            alt="Portræt af Martin Hammerum Ærensgaard" width="600" height="800" />
+          <p>
+            Jeg trives med at sparre med andre og tager gerne selv ansvar.
+            Når jeg først er i gang med et projekt, slipper jeg det sjældent,
+            før detaljerne er på plads.
+          </p>
+          <a href="mailto:martinhammerum2@gmail.com">martinhammerum2@gmail.com <LinkArrow /></a>
         </div>
       </section>
       <section className="about-toolbox" aria-labelledby="tools-heading">
         <h2 id="tools-heading">Mine værktøjer</h2>
         <ul>
-          {tools.map((tool) => (
-            <li key={tool}>
-              <img src={`${import.meta.env.BASE_URL}${tool.toLowerCase()}-logo.svg`}
-                alt="" width="28" height="28" loading="lazy" />
-              {tool}
-            </li>
-          ))}
+          {tools.map((tool) => <li key={tool}>{tool}</li>)}
         </ul>
       </section>
     </div>
   );
 }
-
-export default AboutPage;
