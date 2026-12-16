@@ -8,62 +8,70 @@
 .cover {
   position: relative;
   isolation: isolate;
-  height: clamp(44vw, 79svh, 55vw);
+  height: clamp(41vw, 75svh, 54vw);
+}
+
+/* Extend the light behind the navigation, then fade to the gallery background. */
+.cover::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: min(-10vw, -5rem) calc(-1 * var(--gutter)) 0;
+  background: radial-gradient(ellipse 42% 60% at 53% 42%, var(--portrait-light));
+  pointer-events: none;
 }
 
 .cover h1 {
   margin: 0;
   color: inherit;
-  font: 400 14.2vw/.88 var(--display);
-  letter-spacing: -.049em;
+  font: 400 12.7vw/.94 var(--text-font);
+  letter-spacing: -.032em;
+  text-transform: none;
   pointer-events: none;
 }
 
 .cover h1 span {
   position: absolute;
-  z-index: 2;
-  top: 2%;
-  left: -.04em;
+  z-index: 1;
+  top: 3%;
+  left: -.065em;
 }
 
 .cover h1 span:last-child {
-  inset: auto 0 6% auto;
-  font-size: 12.1vw;
+  inset: auto 0 8% auto;
+  font-size: 15vw;
+  letter-spacing: -.05em;
 }
 
 .cover .portrait {
   position: absolute;
-  overflow: hidden;
-  left: 35%;
-  top: 15%;
-  width: 30%;
-  height: 68%;
-  background: linear-gradient(140deg, #555450, #222224 80%);
-}
-
-.cover .portrait::after {
-  content: "";
-  position: absolute;
-  inset: 72% 0 0;
-  background: linear-gradient(transparent, rgb(0 0 0 / 65%));
+  left: 53%;
+  translate: -50% 0;
+  top: 3%;
+  width: 35%;
+  height: 91%;
 }
 
 .cover .portrait img {
   position: absolute;
   max-width: none;
-  height: 141%;
-  min-width: 100%;
-  object-fit: cover;
+  width: auto;
+  height: 135%;
   left: 50%;
   top: -24%;
   translate: -50% 0;
-  filter: grayscale(1) contrast(1.25) brightness(.78);
+  filter: grayscale(1) contrast(1.12);
+  mask-image:
+    linear-gradient(to bottom, #000 55%, transparent 81%),
+    linear-gradient(to left, transparent, #000 20%);
+  mask-composite: intersect;
+  pointer-events: none;
 }
 
 .cover p {
   position: absolute;
   margin: 0;
-  bottom: 9%;
+  bottom: 11%;
   color: inherit;
   line-height: 1.45;
 }
@@ -75,19 +83,31 @@
 
 .work-toolbar {
   justify-content: space-between;
-  padding: 1.2rem 0;
+  padding: clamp(1.2rem, 2vw, 4rem) 0;
 }
 
 .work-toolbar h2 {
-  font: inherit;
-  letter-spacing: inherit;
+  font: 400 clamp(2rem, 3.75vw, 8rem)/1.1 var(--text-font);
+  letter-spacing: -.06em;
+  text-transform: none;
   color: inherit;
   margin: 0;
 }
 
+.work-toolbar sup {
+  vertical-align: top;
+  font-size: .4em;
+  letter-spacing: -.035em;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
 .work-toolbar button {
+  display: inline-flex;
+  align-items: center;
+  gap: .55em;
   background: transparent;
-  color: #a4a39e;
+  color: var(--muted);
   border: none;
   text-transform: inherit;
   letter-spacing: inherit;
@@ -96,7 +116,8 @@
   cursor: pointer;
 }
 
-.work-toolbar button[aria-pressed="true"] {
+.work-toolbar button[aria-pressed="true"],
+.work-toolbar button:hover {
   color: inherit;
   text-decoration: underline;
   text-underline-offset: .4em;
@@ -126,7 +147,7 @@
 
 .case-photo {
   overflow: hidden;
-  background: #deddd9;
+  background: #252629;
   aspect-ratio: 4 / 3;
 }
 
@@ -182,14 +203,14 @@
 
 .case-link h3 {
   margin: 0;
-  font: 500 clamp(1rem, 1.5vw, 1.65rem)/1.1 var(--text-font);
+  font: 500 clamp(1rem, 1.5vw, 3rem)/1.1 var(--text-font);
   color: inherit;
   letter-spacing: -.025em;
   text-transform: none;
 }
 
 .case-grid h3 {
-  font-size: clamp(1.25rem, 1.85vw, 2rem);
+  font-size: clamp(1.25rem, 1.85vw, 3.75rem);
 }
 
 .case-caption {
@@ -200,8 +221,8 @@
 }
 
 .case-caption span {
-  font-size: clamp(.85rem, 1vw, 1rem);
-  color: #aaa9a4;
+  font-size: clamp(.85rem, 1vw, 1.875rem);
+  color: var(--muted);
 }
 
 .case-link svg {
@@ -209,8 +230,8 @@
 }
 
 .case-list .case-link {
-  grid-template-columns: clamp(60px, 8vw, 96px) 1fr auto;
-  padding: 1rem 0;
+  grid-template-columns: clamp(60px, 8vw, 160px) 1fr auto;
+  padding: clamp(1rem, 1.2vw, 2rem) 0;
   border-top: 1px solid var(--rule);
 }
 
@@ -236,48 +257,62 @@
 
   .case-link:is(:hover, :focus-visible) img {
     filter: none;
-    transform: scale(1.035);
-  }
-
-  /* Keep the overlapping name on the same rendering layers throughout the zoom. */
-  .cover .portrait img {
-    will-change: transform;
-  }
-
-  .cover .portrait:is(:hover, :focus-visible) img {
-    transform: scale(1.035);
   }
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .case-photo img,
+  .case-photo img {
+    transition: filter .35s ease, transform .55s var(--ease-out);
+  }
+
+  .work-toolbar button {
+    transition: color .25s ease;
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  /* Keep the overlapping name on the same rendering layers throughout the zoom. */
   .cover .portrait img {
-    transition: filter .35s ease, transform .55s ease;
+    will-change: transform;
+    transition: transform .6s var(--ease-out);
+  }
+
+  .case-link:is(:hover, :focus-visible) img,
+  .cover .portrait:is(:hover, :focus-visible) img {
+    transform: scale(1.025);
   }
 }
 
 .lookbook footer {
-  margin-top: clamp(4rem, 8vw, 10rem);
-  padding: 5vw 0 2rem;
+  margin-top: clamp(4rem, 8vw, 14rem);
+  padding: 5vw 0 clamp(2rem, 4vw, 6rem);
 }
 
 .lookbook footer h2 {
   color: inherit;
-  font: 400 8.5vw/1 var(--display);
-  letter-spacing: -.065em;
-  margin-bottom: 5vw;
+  font: 400 9vw/1 var(--text-font);
+  letter-spacing: -.055em;
+  margin: 0 0 5vw -.06em;
   text-transform: none;
 }
 
 .contact-row {
   flex-wrap: wrap;
+  align-items: baseline;
 }
 
-.contact-row a:first-child {
-  font-size: clamp(1rem, 1.7vw, 2rem);
+.contact-row .email-link {
+  font-size: clamp(1rem, 1.7vw, 3.5rem);
   letter-spacing: -.025em;
-  text-transform: none;
   margin-right: auto;
+}
+
+.back-to-top svg {
+  rotate: -45deg;
+}
+
+.lookbook .back-to-top:is(:hover, :focus-visible) svg {
+  translate: 0 -.12em;
 }
 
 @media (max-width: 700px) {
@@ -285,24 +320,57 @@
     height: 122vw;
   }
 
+  .cover::before {
+    background: radial-gradient(ellipse 80% 47% at 52% 53%, var(--portrait-light));
+  }
+
   .cover h1 {
-    font-size: 20vw;
+    font-size: 24vw;
   }
 
   .cover h1 span:last-child {
-    font-size: 12.95vw;
-    bottom: 20%;
+    font-size: 17vw;
+    bottom: 19%;
   }
 
   .cover .portrait {
-    top: 12%;
-    left: 21%;
-    width: 58%;
-    height: 63%;
+    left: 50%;
+    top: 22%;
+    width: 65%;
+    height: 60%;
+  }
+
+  .cover .portrait img {
+    width: 150%;
+    height: auto;
+    top: -18%;
   }
 
   .cover p {
     bottom: 4%;
+  }
+
+  .work-toolbar,
+  .work-toolbar div {
+    gap: 4vw;
+  }
+
+  .work-toolbar h2 {
+    font-size: 8vw;
+  }
+
+  .lookbook footer h2 {
+    font-size: 13vw;
+    text-wrap: balance;
+  }
+
+  .contact-row {
+    display: grid;
+    grid-template-columns: auto auto 1fr;
+  }
+
+  .contact-row .email-link {
+    grid-column: 1 / -1;
   }
 
   .case-grid {
@@ -326,9 +394,5 @@
 
   .case-grid [data-project="wanted-archives"] img {
     translate: -32% -38.5%;
-  }
-
-  .contact-row a:first-child {
-    width: 100%;
   }
 }

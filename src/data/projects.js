@@ -1,115 +1,144 @@
+export const appleInsights = {
+  slug: "apple-insights",
+  category: "Interaktiv årsopsummering",
+  title: "Apple Insights",
+  year: "2026",
+  summary: "Interaktiv oplevelse, der viser, hvordan du har brugt din iPhone i 2026.",
+  description:
+    "Apple Insights er en interaktiv oplevelse, der viser, hvordan du har brugt din iPhone i 2026. Oplevelsen er bygget på data fra din iPhone og viser din brug af skærmtid, fotos og sundhed.",
+  note: "Dette er ikke et officielt samarbejde med Apple og dataene er kun testdata.",
+  tags: ["Next.js", "Figma", "Supabase", "Motion", "Rive"],
+  links: [
+    { label: "Udforsk projektet", href: "https://appleinsights.dk" },
+    { label: "GitHub", href: "https://github.com/Sebbbenator/apple-insights" },
+    {
+      label: "Figma-prototype",
+      href: "https://www.figma.com/design/uNR786zuGSioQMDIHqyS6V/Dynamic-User-Interface--Copy-?node-id=198-309",
+    },
+  ],
+  image: `${import.meta.env.BASE_URL}apple-insights-start-screen-mockup.jpg`,
+  galleryImage: `${import.meta.env.BASE_URL}apple-insights-home-settings-mockup.jpg`,
+  photoSteps: [
+    {
+      title: "Startskærm",
+      image: `${import.meta.env.BASE_URL}apple-insights-fotos-1-mockup.jpg`,
+      alt: "Startskærmen viser Fotos som den næste app i årsoversigten.",
+    },
+    {
+      title: "Året i tal",
+      image: `${import.meta.env.BASE_URL}apple-insights-fotos-2-mockup.jpg`,
+      alt: "En stak billeder og årets samlede antal på 10.353 fotos.",
+    },
+    {
+      title: "Måned for måned",
+      image: `${import.meta.env.BASE_URL}apple-insights-fotos-3-mockup.jpg`,
+      alt: "En cirkel af minder med juli i fokus og 1.529 billeder fra måneden.",
+    },
+    {
+      title: "Personlig reward",
+      image: `${import.meta.env.BASE_URL}apple-insights-fotos-4-mockup.jpg`,
+      alt: "Den personlige belønning i Fotos viser en Memoji og teksten »Du er årets Fotograf«.",
+    },
+  ],
+  designImage: `${import.meta.env.BASE_URL}apple-insights-design.jpg`,
+};
+
+export const laRouge = {
+  slug: "la-rouge-doccasion",
+  category: "Visuel identitet og webshop",
+  title: "La Rouge / d'occasion",
+  year: "2026",
+  summary: "Secondhand subbrand for La Rouge.",
+  description:
+    "D'occasion er et subbrand af La Rouge, der fokuserer på deres secondhand tøj og accessoires. Fokus har været at udvikle en ny visuel identitet, der afspejler brandets værdier og vision kombineret med en optimering af brugeroplevelsen på deres webshop.",
+  tags: [
+    "Figma",
+    "Optimization",
+    "Subbrand Development",
+    "UI/UX design",
+    "Prototyping",
+  ],
+  image: `${import.meta.env.BASE_URL}doccasion-mockup.jpg`,
+  links: [
+    {
+      label: "Prøv prototypen",
+      href: "https://www.figma.com/proto/i98oArkal1wU1PSigmsBzn/La-Rogue-Secondhand-Case?node-id=513-12734&viewport=-2134%2C-188%2C0.22&t=azMIAeRv3txJ5ZNO-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=513%3A12734&show-proto-sidebar=1&page-id=225%3A3",
+    },
+    {
+      label: "Præsentation",
+      href: "https://www.figma.com/deck/k9t9S5ReQ6FOBMath4fX5P",
+    },
+    {
+      label: "Branddeck",
+      href: "https://www.figma.com/design/i98oArkal1wU1PSigmsBzn/La-Rogue-Secondhand-Case?node-id=721-6304&t=wQCrxhAEY6CIGEQf-1",
+    },
+  ],
+  designLink: {
+    label: "Åbn i Figma",
+    href: "https://www.figma.com/design/i98oArkal1wU1PSigmsBzn/La-Rogue-Secondhand-Case?node-id=721-6304",
+  },
+  background: [
+    {
+      title: "Udfordringen",
+      paragraphs: [
+        "Tredje og sidste case handler om La Rouge, et dansk modebrand med fokus på tøj der supplerer kvinden som hun er. Udfordringen hos La Rouge ligger i deres secondhand/re-commerce univers, hvor kunder kan købe og sælge tøj fra virksomheden, som de ikke længere bruger.",
+        "Initiativet lever lidt i skyggen af hovedbrandet, uden sin egen visuelle identitet, tone of voice eller dedikerede kommunikationsindsats. Dette betyder altså, at konceptets potentiale ikke bliver udnyttet, ligesom andre danske virksomheder såsom MOS MOSH og Skagen Clothing ellers viser kan løftes til en selvstændig forretning med sit eget udtryk, når det får plads til at leve for sig selv.",
+      ],
+    },
+    {
+      title: "Målgruppe og research",
+      paragraphs: [
+        "På baggrund af udviklingen af subbrandet er der lavet desk research, hvor forskellige indsigter har lagt grundlaget for målgruppevalg, designsystem, general redesign mm. Med desk researchen kunne vi konstatere, at den nuværende La Rouge målgruppe ikke engagerer sig i recommerce. En ny målgruppe vil altså bedre kunne sælge brugt tøj til en lavere pris, da den yngre befolkning er dem, der køber mest secondhand.",
+        "Ud fra en SWOT-analyse fandt vi også frem til, at virksomhedens nuværende svagheder primært ligger i en forholdsvis utydelig identitet, især for den yngre målgruppe, der gerne skulle overtage tøjet. Re-commerce delen forsvinder også lidt i hovedbrandet og det bliver forvirrende når det står under samme navn. Dette resulterede også i, at tøjet oftest bliver solgt gennem Vinted frem for deres egen hjemmeside, hvilket La Rouge ikke får nogen fortjeneste for.",
+        "Som styrke har La Rouge dog kvalitet, feminin og rebelsk baggrund, tidsløshed og ansvarlighed, hvilket er værdifulde elementer, som kan overdrages til D’occasion.",
+      ],
+    },
+    {
+      title: "Navn og tone of voice",
+      paragraphs: [
+        "Efter vores research begyndte vi med design og den visuelle identitet. Resultatet er D’occasion, subbrandet til La Rouge, som omhandler køb og salg af La Rouge tøj. D’occasions tone of voice er mere legende, uformel, lidt ukonventionel og rebelsk, men holder stadig fast i styrkerne fra La Rouge. Kunden skal altså aldrig være i tvivl om, hvor D’occasion kommer fra. Derfor bliver tonen også lidt frækkere og mere direkte og målet er at fortælle tøjets historie.",
+        "På denne måde kan subbrandet markedsføres og appellere til en yngre målgruppe, som overtager tøjet fra den tidligere, ældre målgruppe.",
+        "Ift. værdiskabelse og forretningspotentiale så kan det nye subbrand sikre La Rouge en mere bæredygtig virksomhed, mere omsætning samt en større kundebase. Forhåbentligt har La Rouge også mulighed for at få solgt tøjet gennem deres egen hjemmeside frem for Vinted og andre sider.",
+      ],
+    },
+  ],
+  process: [
+    {
+      title: "Indsigter",
+      image: `${import.meta.env.BASE_URL}doccasion-indsigter.jpg`,
+      alt: "Tre indsigter om videresalg på Vinted, en enklere proces for sælgeren og behovet for et selvstændigt subbrand.",
+    },
+    {
+      title: "Moodboards",
+      image: `${import.meta.env.BASE_URL}doccasion-moodboards.jpg`,
+      alt: "Fire visuelle retninger samlet om det valgte moodboard med fransk håndskrift, modefotografi og røde detaljer.",
+    },
+    {
+      title: "Branddeck",
+      image: `${import.meta.env.BASE_URL}doccasion-branddeck.jpg`,
+      alt: "D’occasions håndskrevne logo, røde farvepalet, typografi og eksempler på emballage og tone of voice.",
+    },
+  ],
+  shopPages: [
+    {
+      title: "Forside",
+      image: `${import.meta.env.BASE_URL}doccasion-front-page.jpg`,
+      before: "La Rouges secondhandside med et produktgitter under hovedmenuen.",
+      after: "D’occasions forside med separate indgange til Secondhand Shop og Trade In.",
+    },
+    {
+      title: "Produktside",
+      image: `${import.meta.env.BASE_URL}doccasion-product-page.jpg`,
+      before: "En stribet blazer i La Rouges oprindelige webshop.",
+      after: "Blazeren i D’occasions webshop med valg af stand og størrelse over købsknappen.",
+    },
+  ],
+  nextSteps: "Næste skridt for D’occasion vil være markedsføring, bedre hi-fi-prototype eller direkte launch af webshoppen. Derudover kan der passende videreudvikles på designsystemet for generelt at gøre subbrandet endnu stærkere i sin kommunikation og for at gøre Figma filen mere overskuelig for fremtidige meddesignere.",
+};
+
 const projects = [
-  {
-    slug: "apple-insights",
-    category: "Interaktiv årsopsummering",
-    title: "Apple Insights",
-    year: "2026",
-    summary:
-      "Interaktiv oplevelse, der viser, hvordan du har brugt din iPhone i 2026.",
-    description:
-      "Apple Insights er en interaktiv oplevelse, der viser, hvordan du har brugt din iPhone i 2026. Oplevelsen er bygget på data fra din iPhone og viser din brug af skærmtid, fotos og sundhed. Dette er ikke et officielt samarbejde med Apple og dataene er kun testdata.",
-    tags: ["Next.js", "Figma", "Supabase", "Motion", "Rive"],
-    links: [
-      { label: "Udforsk projekt", href: "https://appleinsights.dk" },
-      {
-        label: "GitHub repository",
-        href: "https://github.com/Sebbbenator/apple-insights",
-      },
-      {
-        label: "Figma prototype",
-        href: "https://www.figma.com/design/uNR786zuGSioQMDIHqyS6V/Dynamic-User-Interface--Copy-?node-id=198-309",
-      },
-    ],
-    image: `${import.meta.env.BASE_URL}apple-insights-start-screen-mockup.jpg`,
-    galleryImage: `${import.meta.env.BASE_URL}apple-insights-home-settings-mockup.jpg`,
-    detailImages: [
-      `${import.meta.env.BASE_URL}apple-insights-start-screen-mockup.jpg`,
-      `${import.meta.env.BASE_URL}apple-insights-home-settings-mockup.jpg`,
-      `${import.meta.env.BASE_URL}apple-insights-fotos-1-mockup.jpg`,
-      `${import.meta.env.BASE_URL}apple-insights-fotos-2-mockup.jpg`,
-      `${import.meta.env.BASE_URL}apple-insights-fotos-3-mockup.jpg`,
-      `${import.meta.env.BASE_URL}apple-insights-fotos-4-mockup.jpg`,
-      `${import.meta.env.BASE_URL}apple-insights-design.jpg`,
-    ],
-  },
-  {
-    slug: "la-rouge-doccasion",
-    category: "Visuel identitet og webshop",
-    title: "La Rouge / d'occasion",
-    year: "2026",
-    summary: "Secondhand subbrand for La Rouge.",
-    description:
-      "D'occasion er et subbrand af La Rouge, der fokuserer på deres secondhand tøj og accessoires. Fokus har været at udvikle en ny visuel identitet, der afspejler brandets værdier og vision kombineret med en optimering af brugeroplevelsen på deres webshop.",
-    tags: [
-      "Figma",
-      "Optimization",
-      "Subbrand Development",
-      "UI/UX design",
-      "Prototyping",
-    ],
-    image: `${import.meta.env.BASE_URL}doccasion-mockup.jpg`,
-    detailImages: [`${import.meta.env.BASE_URL}doccasion-mockup.jpg`],
-    links: [
-      {
-        label: "Udforsk projekt",
-        href: "https://www.figma.com/design/i98oArkal1wU1PSigmsBzn/La-Rogue-Secondhand-Case?node-id=721-6304",
-      },
-      {
-        label: "Figma prototype",
-        href: "https://www.figma.com/proto/i98oArkal1wU1PSigmsBzn/La-Rogue-Secondhand-Case?node-id=513-12734&viewport=-2134%2C-188%2C0.22&t=azMIAeRv3txJ5ZNO-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=513%3A12734&show-proto-sidebar=1&page-id=225%3A3",
-      },
-      {
-        label: "Figma præsentation",
-        href: "https://www.figma.com/deck/k9t9S5ReQ6FOBMath4fX5P",
-      },
-      {
-        label: "Branddeck",
-        href: "https://www.figma.com/design/i98oArkal1wU1PSigmsBzn/La-Rogue-Secondhand-Case?node-id=721-6304&t=wQCrxhAEY6CIGEQf-1",
-      },
-    ],
-    content: [
-      {
-        type: "image",
-        src: `${import.meta.env.BASE_URL}doccasion-mockup.jpg`,
-      },
-      {
-        type: "text",
-        text: "Tredje og sidste case handler om La Rouge, et dansk modebrand med fokus på tøj der supplerer kvinden som hun er. Udfordringen hos Le Rouge ligger i deres secondhand/re-commerce univers, hvor kunder kan købe og sælge tøj fra virksomheden, som de ikke længere bruger. Initiativet lever lidt i skyggen af hovedbrandet, uden sin egen visuelle identitet, tone of voice eller dedikerede kommunikationsindsats. Dette betyder altså, at konceptets potentiale ikke bliver udnyttet, ligesom andre danske virksomheder såsom MOS MOSH og Skagen Clothing ellers viser kan løftes til en selvstændig forretning med sit eget udtryk, når det får plads til at leve for sig selv.",
-      },
-      {
-        type: "image",
-        src: `${import.meta.env.BASE_URL}doccasion-indsigter.jpg`,
-      },
-      {
-        type: "text",
-        text: "På baggrund af udviklingen af subbrandet er der lavet desk research, hvor forskellige indsigter har lagt grundlaget for målgruppevalg, designsystem, general redesign mm. Med desk researchen kunne vi konstatere, at den nuværende La Rouge målgruppe ikke engagerer sig i recommerce. En ny målgruppe vil altså bedre kunne sælge brugt tøj til en lavere pris, da den yngre befolkning er dem, der køber mest secondhand. Ud fra en SWOT-analyse fandt vi også frem til, at virksomhedens nuværende svagheder primært ligger i en forholdsvis utydelig identitet, især for den yngre målgruppe, der gerne skulle overtage tøjet. Re-commerce delen forsvinder også lidt i hovedbrandet og det bliver forvirrende når det står under samme navn. Dette resulterede også i, at tøjet oftest bliver solgt gennem Vinted frem for deres egen hjemmeside, hvilket La Rouge ikke får nogen fortjeneste for. Som styrke har La Rouge dog kvalitet, feminin og rebelsk baggrund, tidsløshed og ansvarlighed, hvilket er værdifulde elementer, som kan overdrages til D’occasion.",
-      },
-      {
-        type: "image",
-        src: `${import.meta.env.BASE_URL}doccasion-moodboards.jpg`,
-      },
-      {
-        type: "text",
-        text: "Efter vores research begyndte vi med design og den visuelle identitet. Resultatet er D’occasion, subbrandet til La Rouge, som omhandler køb og salg af La Rouge tøj. D’occasions tone of voice er mere legende, uformel, lidt ukonventionel og rebelsk, men holder stadig fast i styrkerne fra La Rouge. Kunden skal altså aldrig være i tvivl om, hvor D’occasion kommer fra. Derfor bliver tonen også lidt frækkere og mere direkte og målet er at fortælle tøjets historie. På denne måde kan subbrandet markedsføres og appellere til en yngre målgruppe, som overtager tøjet fra den tidligere, ældre målgruppe. Ift. værdiskabelse og forretningspotentiale så kan det nye subbrand sikre La Rouge en mere bæredygtig virksomhed, mere omsætning samt en større kundebase. Forhåbentligt har La Rouge også mulighed for at få solgt tøjet gennem deres egen hjemmeside frem for Vinted og andre sider.",
-      },
-      {
-        type: "image",
-        src: `${import.meta.env.BASE_URL}doccasion-branddeck.jpg`,
-      },
-      {
-        type: "image",
-        src: `${import.meta.env.BASE_URL}doccasion-front-page.jpg`,
-      },
-      {
-        type: "image",
-        src: `${import.meta.env.BASE_URL}doccasion-product-page.jpg`,
-      },
-      {
-        type: "text",
-        text: "Næste skridt for D’occasion vil være markedsføring, bedre hi-fi-prototype eller direkte launch af webshoppen. Derudover kan der passende videreudvikles på designsystemet for generelt at gøre subbrandet endnu stærkere i sin kommunikation og for at gøre Figma filen mere overskuelig for fremtidige meddesignere.",
-      },
-    ],
-  },
+  appleInsights,
+  laRouge,
   {
     slug: "vuuh",
     category: "Onboarding i Shopify",

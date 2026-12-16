@@ -2,6 +2,7 @@ import { Link } from "react-router";
 import LinkArrow from "../components/LinkArrow";
 import ProjectImage from "../components/ProjectImage";
 import projects from "../data/projects";
+import portraitSmall from "../images/portrait-home-768.webp";
 import "./HomePage.css";
 
 function HomePage({ listView, setListView }) {
@@ -13,7 +14,16 @@ function HomePage({ listView, setListView }) {
           <span>Ærensgaard</span>
         </h1>
         <Link className="portrait" to="/about" aria-label="Om Martin Hammerum Ærensgaard">
-          <img src="/portrait-lossless.webp" alt="" fetchPriority="high" />
+          <img
+            className="portrait-image"
+            src="/portrait-lossless.webp"
+            srcSet={`${portraitSmall} 768w, /portrait-lossless.webp 1198w`}
+            sizes="(max-width: 700px) 90vw, clamp(46vw, 84svh, 61vw)"
+            width="1198"
+            height="1313"
+            alt=""
+            fetchPriority="high"
+          />
         </Link>
         <p>Design &amp; kode<br />Aarhus, DK</p>
       </section>
@@ -22,8 +32,18 @@ function HomePage({ listView, setListView }) {
         <div className="work-toolbar">
           <h2 id="work-heading">Projekter <sup>({projects.length})</sup></h2>
           <div role="group" aria-label="Vis projekter som">
-            <button type="button" aria-pressed={!listView} onClick={() => setListView(false)}>Galleri</button>
-            <button type="button" aria-pressed={listView} onClick={() => setListView(true)}>Liste</button>
+            <button type="button" aria-pressed={!listView} onClick={() => setListView(false)}>
+              <svg width="1em" height="1em" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                <path d="M1 1h6v6H1zM9 1h6v6H9zM1 9h6v6H1zM9 9h6v6H9z" />
+              </svg>
+              Galleri
+            </button>
+            <button type="button" aria-pressed={listView} onClick={() => setListView(true)}>
+              <svg width="1em" height="1em" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                <path d="M1 2h14v2H1zM1 7h14v2H1zM1 12h14v2H1z" />
+              </svg>
+              Liste
+            </button>
           </div>
         </div>
         <div className={listView ? "case-list" : "case-grid"}>
@@ -48,16 +68,16 @@ function HomePage({ listView, setListView }) {
       </section>
 
       <footer id="kontakt">
-        <h2>Lad os kreere <em>sammen.</em></h2>
+        <h2>Lad os kreere sammen.</h2>
         <div className="contact-row">
-          <a href="mailto:martinhammerum2@gmail.com">martinhammerum2@gmail.com</a>
+          <a className="email-link" href="mailto:martinhammerum2@gmail.com">martinhammerum2@gmail.com <LinkArrow /></a>
           <a href="https://www.linkedin.com/in/martin-%C3%A6rensgaard-a649a026b/" rel="noreferrer" target="_blank">
             LinkedIn <LinkArrow />
           </a>
           <a href="https://github.com/25maae" rel="noreferrer" target="_blank">
             GitHub <LinkArrow />
           </a>
-          <Link to="/">Til toppen ↑</Link>
+          <Link className="back-to-top" to="/">Til toppen <LinkArrow /></Link>
         </div>
       </footer>
     </>

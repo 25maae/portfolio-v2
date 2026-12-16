@@ -1,19 +1,23 @@
 body:has(.lookbook) {
+  --ink: #0c0d0e;
   min-width: 0;
-  background: #101010;
+  background: var(--ink);
 }
 
 .lookbook {
-  --paper: #e6e3dc;
-  --rule: #4a4947;
-  --display: "Times New Roman", Times, serif;
+  --paper: #f3f3f1;
+  --muted: #a7aaae;
+  --rule: #ffffff38;
+  --gutter: 3.2vw;
+  --portrait-light: #73767a, #252629 56%, var(--ink);
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
   display: flex;
   flex-direction: column;
   min-height: 100svh;
-  background: #101010;
+  background: var(--ink);
   color: var(--paper);
-  padding: 0 3.2vw;
-  font: 500 clamp(.75rem, .95vw, 1rem)/1.3 var(--text-font);
+  padding: 0 var(--gutter);
+  font: 500 clamp(.75rem, .95vw, 1.75rem)/1.3 var(--text-font);
   text-transform: uppercase;
   letter-spacing: .045em;
 }
@@ -41,6 +45,8 @@ body:has(.lookbook) {
 }
 
 .lookbook-nav {
+  position: relative;
+  z-index: 1;
   padding: clamp(1rem, 1.7vw, 2rem) 0;
 }
 
@@ -58,21 +64,55 @@ body:has(.lookbook) {
 }
 
 .lookbook-nav .monogram {
-  font: italic 600 clamp(2.4rem, 4vw, 5rem)/1 var(--display);
+  font: italic 600 clamp(2.4rem, 4vw, 5rem)/1 "Times New Roman", Times, serif;
   letter-spacing: -.08em;
   padding-right: .18em;
 }
 
 .lookbook-nav a[aria-current="page"],
 .lookbook-nav a:not(.monogram):hover,
-.contact-row a:hover {
+.contact-row a:not(.email-link):hover {
   text-decoration: underline;
   text-underline-offset: .3em;
 }
 
+.lookbook .email-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .55em;
+  min-height: 44px;
+  border-bottom: 1px solid currentColor;
+  text-transform: none;
+}
+
+.email-link svg {
+  font-size: 1.25em;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .lookbook .portrait-image {
+    animation: portrait-in .55s var(--ease-out);
+  }
+
+  .lookbook a svg {
+    transition: translate .3s var(--ease-out);
+  }
+
+  .lookbook a:is(:hover, :focus-visible) svg {
+    translate: .12em -.12em;
+  }
+}
+
+@keyframes portrait-in {
+  from {
+    opacity: 0;
+    transform: translateY(.75rem);
+  }
+}
+
 @media (max-width: 700px) {
   .lookbook {
-    padding: 0 4vw;
+    --gutter: 4vw;
     font-size: .7rem;
   }
 

@@ -3,7 +3,9 @@ import { useEffect, useState } from "react";
 import LookbookLayout from "./components/LookbookLayout";
 import Navbar from "./components/Navbar";
 import AboutPage from "./pages/AboutPage";
+import AppleInsightsPage from "./pages/AppleInsightsPage";
 import HomePage from "./pages/HomePage";
+import LaRougePage from "./pages/LaRougePage";
 import NotFoundPage from "./pages/NotFoundPage";
 import ProjectPage from "./pages/ProjectPage";
 import { ReactLenis, useLenis } from "/utils/lenis";
@@ -40,6 +42,8 @@ function App() {
             element={<HomePage listView={listView} setListView={setListView} />}
           />
           <Route path="/about" element={<AboutPage />} />
+          <Route path="/projects/apple-insights" element={<AppleInsightsPage />} />
+          <Route path="/projects/la-rouge-doccasion" element={<LaRougePage />} />
         </Route>
         <Route path="/projects" element={<Navigate to="/#projekter" replace />} />
         <Route path="/contact" element={<Navigate to="/#kontakt" replace />} />
