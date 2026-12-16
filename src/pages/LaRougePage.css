@@ -30,10 +30,14 @@
   gap: .75rem 2vw;
 }
 
+.rouge-intro {
+  align-items: start;
+}
+
 .rouge-intro .study-image {
   align-self: start;
   position: sticky;
-  top: 2rem;
+  top: clamp(2rem, 5svh, 4rem);
   aspect-ratio: 4 / 3;
   overflow: hidden;
 }
@@ -48,39 +52,64 @@
   translate: -48.7% -42.5%;
 }
 
-.rouge-intro details {
-  border-top: 1px solid var(--rule);
-}
-
-.rouge-intro details:first-of-type {
+.rouge-accordion {
   margin-top: 2em;
 }
 
-.rouge-intro summary {
+.rouge-accordion-item {
+  border-top: 1px solid var(--rule);
+}
+
+.rouge-accordion-item h3 {
+  margin: 0;
+  font: inherit;
+  color: var(--paper);
+}
+
+.rouge-accordion-item button {
   display: flex;
+  width: 100%;
   align-items: center;
   justify-content: space-between;
+  gap: 1rem;
   min-height: 44px;
-  padding-block: .85em;
+  padding: .85em 0;
+  background: none;
+  border: 0;
+  color: var(--paper);
+  font: inherit;
   font-size: var(--copy-size);
+  text-align: left;
   cursor: pointer;
 }
 
-.rouge-intro summary::-webkit-details-marker {
-  display: none;
-}
-
-.rouge-intro summary::after {
-  content: "+";
+.rouge-accordion-icon {
   font-size: 1.25em;
   line-height: 1;
+  color: var(--muted);
 }
 
-.rouge-intro details[open] summary::after {
-  content: "−";
+.rouge-accordion-item[data-open] .rouge-accordion-icon,
+.rouge-accordion-item button:hover .rouge-accordion-icon {
+  color: var(--paper);
 }
 
-.rouge-intro details p {
+.rouge-accordion-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+}
+
+.rouge-accordion-item[data-open] .rouge-accordion-panel {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.rouge-accordion-panel > div {
+  overflow: hidden;
+}
+
+.rouge-accordion-panel p {
   margin: 0 0 1.15em;
 }
 
@@ -128,28 +157,21 @@
   margin-top: .75em;
 }
 
-/* Each 1080 × 600 slide contains two 526 × 374 screens, starting at y=158. */
+/* 1440 × 1024 (45:32) desktop viewports for both Before and After screens. */
 .shop-screen {
   position: relative;
-  aspect-ratio: 526 / 374;
+  aspect-ratio: 45 / 32;
   overflow: hidden;
   background: var(--paper);
 }
 
 .shop-screen img {
   position: absolute;
-  top: calc(-158 / 374 * 100%);
-  width: calc(1080 / 526 * 100%);
-  height: auto;
-  max-width: none;
-}
-
-.shop-screen img:first-child {
-  left: calc(-8 / 526 * 100%);
-}
-
-.shop-screen img:last-child {
-  right: calc(-6 / 526 * 100%);
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
 }
 
 .shop-screen img:last-child[aria-hidden="true"] {
@@ -171,6 +193,10 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  .rouge-accordion-panel {
+    transition: grid-template-rows .3s ease, opacity .25s ease;
+  }
+
   .shop-screen img:last-child {
     transition: opacity .32s ease;
   }

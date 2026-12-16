@@ -122,13 +122,15 @@ export const laRouge = {
   shopPages: [
     {
       title: "Forside",
-      image: `${import.meta.env.BASE_URL}doccasion-front-page.jpg`,
+      beforeImage: `${import.meta.env.BASE_URL}doccasion-front-before.png`,
+      afterImage: `${import.meta.env.BASE_URL}doccasion-front-after.jpg`,
       before: "La Rouges secondhandside med et produktgitter under hovedmenuen.",
       after: "D’occasions forside med separate indgange til Secondhand Shop og Trade In.",
     },
     {
       title: "Produktside",
-      image: `${import.meta.env.BASE_URL}doccasion-product-page.jpg`,
+      beforeImage: `${import.meta.env.BASE_URL}doccasion-product-before.png`,
+      afterImage: `${import.meta.env.BASE_URL}doccasion-product-after.jpg`,
       before: "En stribet blazer i La Rouges oprindelige webshop.",
       after: "Blazeren i D’occasions webshop med valg af stand og størrelse over købsknappen.",
     },

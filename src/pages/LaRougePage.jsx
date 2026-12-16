@@ -1,8 +1,55 @@
-import { useState } from "react";
+import { useId, useState } from "react";
 import CaseStudy, { CaseGallery, ProjectLink } from "../components/CaseStudy";
 import ProjectImage from "../components/ProjectImage";
 import { laRouge as project } from "../data/projects";
 import "./LaRougePage.css";
+
+function BackgroundAccordion({ items }) {
+  const [openIndex, setOpenIndex] = useState(null);
+  const baseId = useId();
+
+  return (
+    <div className="rouge-accordion">
+      {items.map(({ title, paragraphs }, index) => {
+        const isOpen = openIndex === index;
+        const panelId = `${baseId}-panel-${index}`;
+        const buttonId = `${baseId}-button-${index}`;
+
+        return (
+          <div className="rouge-accordion-item" key={title} data-open={isOpen || undefined}>
+            <h3>
+              <button
+                id={buttonId}
+                type="button"
+                aria-expanded={isOpen}
+                aria-controls={panelId}
+                onClick={() => setOpenIndex(isOpen ? null : index)}
+              >
+                <span>{title}</span>
+                <span className="rouge-accordion-icon" aria-hidden="true">
+                  {isOpen ? "−" : "+"}
+                </span>
+              </button>
+            </h3>
+            <div
+              id={panelId}
+              role="region"
+              aria-labelledby={buttonId}
+              className="rouge-accordion-panel"
+              inert={!isOpen || undefined}
+            >
+              <div>
+                {paragraphs.map((text) => (
+                  <p key={text}>{text}</p>
+                ))}
+              </div>
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
 
 function ShopComparison() {
   const [after, setAfter] = useState(true);
@@ -22,10 +69,24 @@ function ShopComparison() {
       </div>
       <div id="shop-pages" aria-live="polite">
         {project.shopPages.map((page) => (
-          <figure key={page.image}>
+          <figure key={page.title}>
             <div className="shop-screen">
-              <ProjectImage src={page.image} alt={page.before} aria-hidden={after} loading="lazy" />
-              <ProjectImage src={page.image} alt={page.after} aria-hidden={!after} loading="lazy" />
+              <ProjectImage
+                src={page.beforeImage}
+                alt={page.before}
+                aria-hidden={after}
+                width="1012"
+                height="720"
+                loading="lazy"
+              />
+              <ProjectImage
+                src={page.afterImage}
+                alt={page.after}
+                aria-hidden={!after}
+                width="2160"
+                height="1536"
+                loading="lazy"
+              />
             </div>
             <figcaption>{page.title}</figcaption>
           </figure>
@@ -40,19 +101,13 @@ export default function LaRougePage() {
     <CaseStudy
       project={project}
       title={<>La Rouge <span>/</span><br />D’occasion</>}
-      label="Fokus"
       coverAlt="D’occasions webshop på en iMac"
     >
       <section className="study-section rouge-intro">
         <div>
           <h2>Et nyt subbrand</h2>
           <p>{project.description}</p>
-          {project.background.map(({ title, paragraphs }) => (
-            <details key={title}>
-              <summary>{title}</summary>
-              {paragraphs.map((text) => <p key={text}>{text}</p>)}
-            </details>
-          ))}
+          <BackgroundAccordion items={project.background} />
         </div>
         <div className="study-image">
           <ProjectImage
