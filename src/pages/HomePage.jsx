@@ -13,7 +13,7 @@ function HomePage({ listView, setListView }) {
           <span>Martin</span>
           <span>Ærensgaard</span>
         </h1>
-        <Link className="portrait" to="/about" aria-label="Om Martin Hammerum Ærensgaard">
+        <div className="portrait" aria-hidden="true">
           <img
             className="portrait-image"
             src="/portrait-lossless.webp"
@@ -24,7 +24,7 @@ function HomePage({ listView, setListView }) {
             alt=""
             fetchPriority="high"
           />
-        </Link>
+        </div>
         <p>Design &amp; kode<br />Aarhus, DK</p>
       </section>
 

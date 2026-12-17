@@ -50,6 +50,7 @@
   top: 3%;
   width: 35%;
   height: 91%;
+  pointer-events: none;
 }
 
 .cover .portrait img {
@@ -60,10 +61,10 @@
   left: 50%;
   top: -24%;
   translate: -50% 0;
-  filter: grayscale(1) contrast(1.12);
+  filter: grayscale(1) brightness(1.04) contrast(0.96);
   mask-image:
-    linear-gradient(to bottom, #000 55%, transparent 81%),
-    linear-gradient(to left, transparent, #000 20%);
+    linear-gradient(to bottom, #000 68%, transparent 94%),
+    linear-gradient(to left, transparent, #000 14%);
   mask-composite: intersect;
   pointer-events: none;
 }
@@ -254,14 +255,7 @@
 }
 
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  /* Keep the overlapping name on the same rendering layers throughout the zoom. */
-  .cover .portrait img {
-    will-change: transform;
-    transition: transform .6s var(--ease-out);
-  }
-
-  .case-link:is(:hover, :focus-visible) img,
-  .cover .portrait:is(:hover, :focus-visible) img {
+  .case-link:is(:hover, :focus-visible) img {
     transform: scale(1.025);
   }
 }
