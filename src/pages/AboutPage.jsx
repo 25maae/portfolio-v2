@@ -25,16 +25,20 @@ export default function AboutPage() {
           <figcaption>Martin Hammerum Ærensgaard</figcaption>
         </figure>
         <div className="about-copy">
-          <p className="about-intro">Jeg er Martin, 24&nbsp;år, og jeg læser multimediedesign i Aarhus.</p>
-          <p>
-            Jeg kan godt lide at have hænderne i både design og kode.
-            Et layout kan se godt ud i Figma, men hvordan føles det
-            at bruge på en telefon?
+          <p className="about-intro">
+            Jeg er Martin, en 24-årig multimediedesign-studerende med hænderne i
+            både design og programmering.
           </p>
           <p>
-            Jeg trives med at sparre med andre og tager gerne selv ansvar.
-            Når jeg først er i gang med et projekt, slipper jeg det sjældent,
-            før detaljerne er på plads.
+            Jeg nyder at arbejde med det visuelle samt de tanker, der skaber
+            fantastiske brugeroplevelser, og jeg sætter stor pris på systemer,
+            når det kommer til digitale løsninger. Når jeg først er i gang med
+            et projekt, slipper jeg det sjældent, før detaljerne er på plads.
+          </p>
+          <p>
+            Jeg trives i teams med samarbejde og sparring, men tager også gerne
+            selvstændigt ansvar. Mit arbejde kendetegnes af struktur, sans for
+            detaljer og en drivkraft i at bringe idéer til live.
           </p>
           <a className="email-link" href="mailto:martinhammerum2@gmail.com">martinhammerum2@gmail.com <LinkArrow /></a>
         </div>
