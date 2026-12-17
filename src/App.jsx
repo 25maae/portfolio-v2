@@ -11,6 +11,7 @@ import MellemrumPage from "./pages/MellemrumPage";
 import NotFoundPage from "./pages/NotFoundPage";
 import ProjectPage from "./pages/ProjectPage";
 import VuuhPage from "./pages/VuuhPage";
+import WantedArchivesPage from "./pages/WantedArchivesPage";
 import { ReactLenis, useLenis } from "/utils/lenis";
 
 function App() {
@@ -50,6 +51,7 @@ function App() {
           <Route path="/projects/vuuh" element={<VuuhPage />} />
           <Route path="/projects/mellemrum" element={<MellemrumPage />} />
           <Route path="/projects/hoomie" element={<HoomiePage />} />
+          <Route path="/projects/wanted-archives" element={<WantedArchivesPage />} />
         </Route>
         <Route path="/projects" element={<Navigate to="/#projekter" replace />} />
         <Route path="/contact" element={<Navigate to="/#kontakt" replace />} />

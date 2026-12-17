@@ -418,47 +418,62 @@ export const hoomie = {
   ],
 };
 
+export const wantedArchives = {
+  slug: "wanted-archives",
+  category: "Webshop til tøj og accessories",
+  title: "Wanted Archives",
+  year: "2026",
+  summary: "Tøj webshop.",
+  description:
+    "Wanted Archives er en webshop, der tilbyder en bred vifte af tøj og accessoires. Webshoppen er designet med fokus på brugeroplevelse og æstetik, og er bygget med HTML, CSS, JavaScript og hostet på GitHub Pages.",
+  tags: [
+    "Design",
+    "Adobe Photoshop",
+    "Customer Experience",
+    "Figma",
+    "Web Shop",
+    "JavaScript",
+  ],
+  image: `${import.meta.env.BASE_URL}wanted-mockup.jpg`,
+  galleryImage: `${import.meta.env.BASE_URL}wanted-product-page-mockup.jpg`,
+  introImage: `${import.meta.env.BASE_URL}wanted-shop-page-mockup.jpg`,
+  instaImage: `${import.meta.env.BASE_URL}wanted-insta-mockup.jpg`,
+  links: [
+    {
+      label: "Udforsk projekt",
+      href: "https://magecties.github.io/customer-experience-exam/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAcGRvZgJleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAac_AMvz6wL_nHp9-zPYRcvhNyldpEHIgwAaaeKyWhrHt2fPxYR3Ip0KB2sU2w_aem_DSO7Dul7YsPjBiGd3XDaOA",
+    },
+    {
+      label: "GitHub repository",
+      href: "http://github.com/Magecties/customer-experience-exam",
+    },
+  ],
+  shopSteps: [
+    {
+      title: "Discover",
+      image: `${import.meta.env.BASE_URL}wanted-discover-clean.jpg`,
+      alt: "Wanted Archives Discover-siden med kategorifiltre og fire redaktionelle lookbook-fotos.",
+    },
+    {
+      title: "Kollektion",
+      image: `${import.meta.env.BASE_URL}wanted-shop-clean.jpg`,
+      alt: "Wanted Archives produktgitter med Splinter Long Sleeve, Embroidery Jorts, Suede Snoafer og jeans.",
+    },
+    {
+      title: "Produktside",
+      image: `${import.meta.env.BASE_URL}wanted-product-clean.jpg`,
+      alt: "Wanted Archives produktside for Embroidery Jorts med modelbillede, produktfoto, farve- og størrelsesvalg.",
+    },
+  ],
+};
+
 const projects = [
   appleInsights,
   laRouge,
   vuuh,
   mellemrum,
   hoomie,
-  {
-    slug: "wanted-archives",
-    category: "Webshop til tøj og accessories",
-    title: "Wanted Archives",
-    year: "2026",
-    summary: "Tøj webshop.",
-    description:
-      "Wanted Archives er en webshop, der tilbyder en bred vifte af tøj og accessoires. Webshoppen er designet med fokus på brugeroplevelse og æstetik, og er bygget med HTML, CSS, JavaScript og hostet på GitHub Pages.",
-    tags: [
-      "Design",
-      "Adobe Photoshop",
-      "Customer Experience",
-      "Figma",
-      "Web Shop",
-      "JavaScript",
-    ],
-    image: `${import.meta.env.BASE_URL}wanted-mockup.jpg`,
-    galleryImage: `${import.meta.env.BASE_URL}wanted-product-page-mockup.jpg`,
-    detailImages: [
-      `${import.meta.env.BASE_URL}wanted-mockup.jpg`,
-      `${import.meta.env.BASE_URL}wanted-product-page-mockup.jpg`,
-      `${import.meta.env.BASE_URL}wanted-shop-page-mockup.jpg`,
-      `${import.meta.env.BASE_URL}wanted-insta-mockup.jpg`,
-    ],
-    links: [
-      {
-        label: "Udforsk projekt",
-        href: "https://magecties.github.io/customer-experience-exam/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAcGRvZgJleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAac_AMvz6wL_nHp9-zPYRcvhNyldpEHIgwAaaeKyWhrHt2fPxYR3Ip0KB2sU2w_aem_DSO7Dul7YsPjBiGd3XDaOA",
-      },
-      {
-        label: "GitHub repository",
-        href: "http://github.com/Magecties/customer-experience-exam",
-      },
-    ],
-  },
+  wantedArchives,
   {
     slug: "to-oel",
     category: "Etiketdesign",
