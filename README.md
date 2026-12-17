@@ -4,4 +4,4 @@ Dette er min portfolio bygget med React, Vite og React Router.
 
 Portfolioen ligger her:
 
-https://25maae.github.io
+https://25maae.github.io/portfolio-v2/
