@@ -1,6 +1,6 @@
 # Min portfolio
 
-Dette er min portfolio bygget med React, Vite og React Router.
+Dette er min portfolio v2 bygget med React, Vite og React Router.
 
 Portfolioen ligger her:
 
