@@ -1,0 +1,97 @@
+.study[data-project="hoomie"] {
+  --preview-ratio: 16 / 10;
+}
+
+[data-project="hoomie"] .study-cover {
+  width: 66vw;
+  object-position: 34% 48%;
+  mask-image:
+    linear-gradient(to right, transparent, #0001 12%, #000 38%),
+    linear-gradient(to bottom, transparent, #0002 10%, #000 30%, #000 74%, transparent),
+    linear-gradient(125deg, #0003 14%, #000 46%, #000 66%, #0004 95%);
+  mask-composite: intersect;
+}
+
+[data-project="hoomie"] .study-details,
+[data-project="hoomie"] .study-details :is(ul, div) {
+  flex-wrap: wrap;
+  gap: .75rem 2vw;
+}
+
+.hoomie-intro .study-image {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #f4f4f4;
+}
+
+.hoomie-intro img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  scale: 1.12;
+}
+
+.hoomie-screens {
+  align-items: start;
+}
+
+.hoomie-screen-sidebar {
+  align-self: start;
+}
+
+.hoomie-screen-caption {
+  margin-top: 1.5rem;
+  min-height: 3.2em;
+}
+
+.hoomie-stage {
+  aspect-ratio: 4 / 3;
+  background: radial-gradient(circle at 50% 48%, #1e2126 0%, #111215 72%);
+  place-items: center;
+  padding: clamp(1.25rem, 2.5vw, 3rem);
+}
+
+.hoomie-stage img {
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  scale: 1;
+}
+
+/* Design process SVGs have varying aspect ratios (~1.64–1.83) — keep uncropped inside a crisp canvas */
+[data-project="hoomie"] .study-gallery:not(.hoomie-screens) .study-preview {
+  background: #141517;
+}
+
+[data-project="hoomie"] .study-gallery:not(.hoomie-screens) .study-preview img {
+  object-fit: contain;
+  padding: clamp(.75rem, 1.5vw, 1.75rem);
+}
+
+@media (max-width: 700px) {
+  [data-project="hoomie"] .study-cover {
+    width: calc(100% + 2 * var(--gutter));
+    margin-top: -.5rem;
+    aspect-ratio: 6 / 5;
+    object-position: center;
+    mask-image:
+      linear-gradient(transparent, #000 28%, #000 72%, transparent),
+      linear-gradient(125deg, #0002 10%, #000 47%, #000 58%, #0004 90%);
+  }
+
+  [data-project="hoomie"] .study-details :is(ul, div) {
+    gap: .5rem 1rem;
+  }
+
+  .hoomie-stage {
+    grid-row: 2;
+    aspect-ratio: 4 / 5;
+  }
+
+  .hoomie-screen-caption {
+    min-height: 0;
+  }
+}

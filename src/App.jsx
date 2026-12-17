@@ -5,9 +5,12 @@ import Navbar from "./components/Navbar";
 import AboutPage from "./pages/AboutPage";
 import AppleInsightsPage from "./pages/AppleInsightsPage";
 import HomePage from "./pages/HomePage";
+import HoomiePage from "./pages/HoomiePage";
 import LaRougePage from "./pages/LaRougePage";
+import MellemrumPage from "./pages/MellemrumPage";
 import NotFoundPage from "./pages/NotFoundPage";
 import ProjectPage from "./pages/ProjectPage";
+import VuuhPage from "./pages/VuuhPage";
 import { ReactLenis, useLenis } from "/utils/lenis";
 
 function App() {
@@ -44,6 +47,9 @@ function App() {
           <Route path="/about" element={<AboutPage />} />
           <Route path="/projects/apple-insights" element={<AppleInsightsPage />} />
           <Route path="/projects/la-rouge-doccasion" element={<LaRougePage />} />
+          <Route path="/projects/vuuh" element={<VuuhPage />} />
+          <Route path="/projects/mellemrum" element={<MellemrumPage />} />
+          <Route path="/projects/hoomie" element={<HoomiePage />} />
         </Route>
         <Route path="/projects" element={<Navigate to="/#projekter" replace />} />
         <Route path="/contact" element={<Navigate to="/#kontakt" replace />} />

@@ -138,220 +138,292 @@ export const laRouge = {
   nextSteps: "Næste skridt for D’occasion vil være markedsføring, bedre hi-fi-prototype eller direkte launch af webshoppen. Derudover kan der passende videreudvikles på designsystemet for generelt at gøre subbrandet endnu stærkere i sin kommunikation og for at gøre Figma filen mere overskuelig for fremtidige meddesignere.",
 };
 
+export const vuuh = {
+  slug: "vuuh",
+  category: "Onboarding i Shopify",
+  title: "Vuuh",
+  year: "2026",
+  summary: "Optimering af onboarding for Shopify applikationen Vuuh.",
+  description:
+    "Vuuh er en Shopify applikation, der hjælper e-commerce virksomheder med at håndtere deres produktdata. Fokus har været at optimere deres onboarding flow, så oplevelsen for brugerne bliver mere intuitivt og brugervenligt.",
+  tags: [
+    "Figma",
+    "Optimization",
+    "Onboarding",
+    "UI/UX design",
+    "Prototyping",
+    "Lottie",
+  ],
+  image: `${import.meta.env.BASE_URL}vuuh-mockup.jpg`,
+  links: [
+    {
+      label: "Prøv prototypen",
+      href: "https://www.figma.com/proto/reqZjXUxZJj8l2q5l9sjf9/Case-2---3.-Semester?node-id=2428-9026&viewport=1217%2C362%2C0.21&t=rFFT8OpWSnVChdUw-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=2428%3A9026&page-id=2137%3A198",
+    },
+    {
+      label: "UX Audit summary",
+      href: "https://www.figma.com/deck/1ZUGhZqIVvQELxucBe6Jci",
+    },
+    {
+      label: "Udforsk projekt",
+      href: "https://www.figma.com/design/reqZjXUxZJj8l2q5l9sjf9/Case-2---3.-Semester?node-id=2137-198&t=E2AvjwVOxQBOffVM-1",
+    },
+  ],
+  designLink: {
+    label: "Åbn i Figma",
+    href: "https://www.figma.com/design/reqZjXUxZJj8l2q5l9sjf9/Case-2---3.-Semester?node-id=2137-198",
+  },
+  background: [
+    {
+      title: "Udfordringen",
+      paragraphs: [
+        "Anden case ud af de tre handler om optimeringen af onbordingsflowet for Vuuh. Udfordringen hos Vuuh er, at den nuværende onboardingsoplevelse for førstegangsbrugere ikke virker gnidningsfrit eller intuitivt og der derfor kan opstå misforståelser og frafald i rejsen. Udfordringen i Vuuh handler altså ikke om, hvorvidt brugeren kan udføre de enkelte handlinger, men om hvorvidt brugeren forstår, hvad næste skridt er, hvorfor det skal udføres og om systemet har registeret handlingen korrekt.",
+        "I forbindelse med onboardingen er der også opstillet to forskellige målgrupper, hvor løsningen gerne skulle være simpel nok for målgruppen der primært arbejder med den fysiske butik, uden at blive for langsom eller begrænset for målgruppen der primært arbejder med e-commerce. Fokus har været på at analysere, redesigne og kvalificere onboardingsoplevelsen hos Vuuh og formålet med opgaven er derfor at forbedre oplevelsen, som gerne skulle resultere i en positiv indflydelse på Vuuhs konvention og kommercielle vækst.",
+      ],
+    },
+    {
+      title: "UX Audit og prioritering",
+      paragraphs: [
+        "På tværs af den Heuristiske Evaluering, Cognitive Walkthrough og Finding Cards er det tydeligt at de kritiske problemer er som følger: Vuuh fortæller ikke konsekvent brugeren, hvor de er, hvad næste skridt er, hvorfor det skal gøres og om handlingen var en succes.",
+        "Prioriteringen i dette projekt har derfor været at udvikle en guide/onboarding der sørger for, at førstegangsbrugeren kommer igennem processen fra start til slut. Dette sørger også for, at begge målgrupper er med, eftersom målgruppen med den fysiske butik bliver guidet igennem uden mulighed for at begå fejl eller komme på et sidespor samtidig med, at målgruppen der primært arbejder med e-commerce har mulighed for at springe onboardingen over med f.eks. ”I’ll do this later” eller ”Go to dashboard” knapperne.",
+      ],
+    },
+    {
+      title: "Værdi for brugere og Vuuh",
+      paragraphs: [
+        "De nye optimeringer er specifikt valgte samt prioriteret da de konkret resulterer i en klar og tydelig retning for brugeren da de nu hele tiden ved, hvad næste handling er. Dermed er der også tydelig feedback da systemet hele tiden viser om en handling lykkedes. Derudover ved brugeren nu også, at de skal trykke videre fra Shopify for at forbinde til Vuuh.",
+        "Optimeringerne skulle gerne være med til at skabe værdi for både Vuuh og deres kunder. Kunderne får en gnidningsfri og intuitiv oplevelse, der sparer deres kunder for tid. Vuuh reducerer også henvendelser fra deres kunder ift. de problemer og fejl, der kunne opstå, samt sparer tid og penge på teknisk support. Dette kunne dermed også sikre Vuuh endnu flere tilmeldinger.",
+      ],
+    },
+  ],
+  onboardingSteps: [
+    {
+      title: "Install Vuuh",
+      image: `${import.meta.env.BASE_URL}vuuh-step-1.png`,
+      alt: "Vuuhs nye dashboard ved opstart med en progress tracker i toppen og tydelig indgang til at forbinde med Shopify.",
+    },
+    {
+      title: "Connect to Shopify",
+      image: `${import.meta.env.BASE_URL}vuuh-step-2.png`,
+      alt: "Progress trackeren markerer første trin som gennemført, og Connect to Shopify-kortet skifter til Connected.",
+    },
+    {
+      title: "See the Magic",
+      image: `${import.meta.env.BASE_URL}vuuh-step-3.png`,
+      alt: "De to første trin er gennemført i progress trackeren, så fokus nu ligger på sidste trin See the Magic.",
+    },
+    {
+      title: "Klar til Vuuh",
+      image: `${import.meta.env.BASE_URL}vuuh-step-4.png`,
+      alt: "Afsluttet onboarding med bekræftelsesbanneret You're ready to use Vuuh over listen med Suggested Brands.",
+    },
+  ],
+  comparisonPages: [
+    {
+      title: "Dashboard",
+      beforeImage: `${import.meta.env.BASE_URL}vuuh-dashboard-before.png`,
+      afterImage: `${import.meta.env.BASE_URL}vuuh-step-1.png`,
+      before: "Vuuhs oprindelige dashboard uden progress tracker eller tydelig rækkefølge for førstegangsbrugere.",
+      after: "Det redesignede dashboard med en tydelig progress tracker i toppen over Connect to Shopify og See the Magic.",
+    },
+    {
+      title: "Ordrer",
+      beforeImage: `${import.meta.env.BASE_URL}vuuh-orders-before.png`,
+      afterImage: `${import.meta.env.BASE_URL}vuuh-orders-after.png`,
+      before: "Den oprindelige ordreside med rækker af statusikoner med spørgsmålstegn uden forklaring.",
+      after: "Den nye ordreside med et testprodukt og in-context guidance, der forklarer næste skridt.",
+    },
+  ],
+  componentsDescription:
+    "Det er vigtigt at brugeren har et visuelt anker som de hele tiden kan finde og genkender, der viser dem, hvor de er i onboarding-processen. Med progress trackeren undgås forvirring om brugerens næste step, og hvilke steps de succesfuldt har udført. Det skal være visuelt tydeligt, hvilke skridt i onboarding-processen brugeren allerede har gennemført, som matcher Progress Trackeren. Derfor er f.eks. komponenten ”connect to Shopify” også gjort grå efter processen. Succes og fejlbeskeder er også vigtige for brugerens rejse gennem Vuuhs onboarding så pop up beskeder/system respons er også blevet tilføjet. Derudover skal brugeren også, gennem processen, opdateres på, at specifikke handlinger loader, lykkedes eller fejlede ved hjælp af loading og states. Når brugeren er færdig med onboardingen skal de selv udforske resten af Vuuh ved hjælp af små scopede in-context guidance til prioriterede sider. Udover design er der også tænkt autofill ift. den data der skal bruges for at forbinde til Shopify. En forbedring der sikrer, at dataen bliver udfyldt korrekt, men også hurtigere så brugeren sparer tid.",
+  componentsImage: `${import.meta.env.BASE_URL}vuuh-components.jpg`,
+  nextSteps:
+    "Næste skridt vil være at teste, om first-time users faktisk kan gennemføre onboarding uden hjælp og forstå sammenhængen mellem Shopify, Vuuh og produktdata. På den måde kan man finde frem til om optimeringerne har gjort en forskel eller om der skal optimeres yderligere eller på andre måder.",
+};
+
+export const mellemrum = {
+  slug: "mellemrum",
+  category: "UX og tilgængelighed",
+  title: "Mellemrum",
+  year: "2026",
+  summary:
+    "Optimering af eventplatformen Mellemrum, med fokus på brugeroplevelse, design, accessibility mm.",
+  description:
+    "Mellemrum er en eventplatform, der tilbyder en bred vifte af events og oplevelser. Fokus har været at optimere siderne så brugeroplevelsen, designet af platformen, accessibility mm. forbedres og brugerne samt andre udviklere har bedre mulighed for at udforske og arbejde med platformen.",
+  tags: [
+    "React",
+    "Optimization",
+    "CRUD",
+    "Accessibility",
+    "Supabase",
+    "Backend",
+  ],
+  image: `${import.meta.env.BASE_URL}mellemrum-mockup.jpg`,
+  frontImage: `${import.meta.env.BASE_URL}mellemrum-front-clean.jpg`,
+  links: [
+    {
+      label: "Udforsk projekt",
+      href: "https://25maae.github.io/mellemrum/",
+    },
+    {
+      label: "GitHub repository",
+      href: "https://github.com/25maae/mellemrum",
+    },
+    {
+      label: "Før ændringerne",
+      href: "https://cederdorff.com/mellemrum/",
+    },
+    {
+      label: "Audits",
+      href: "https://docs.google.com/document/d/1DYcFQU7pyaRJMI1kW5dCOu6093KDgnA9AGXUL9N-YHM/edit?usp=sharing",
+    },
+  ],
+  auditsLink: {
+    label: "Se alle 13 audits",
+    href: "https://docs.google.com/document/d/1DYcFQU7pyaRJMI1kW5dCOu6093KDgnA9AGXUL9N-YHM/edit?usp=sharing",
+  },
+  background: [
+    {
+      title: "Udfordringen",
+      paragraphs: [
+        "Første case ud af tre handler om lokal kultur- og eventplatformen Mellemrum, en eventplatform, hvor brugere kan finde og tilmelde sig koncerter, talks, workshops og andre arrangementer. Udfordringen i dette tilfælde har været, at virksomheden har udviklet en react-prototype, med grundlæggende funktionalitet, dog bygget lidt for hurtigt for at afprøve idéen.",
+        "Koden er altså derfor vanskelig at videreudvikle, brugeroplevelsen er ikke altid konsistent, og løsningen håndterer ikke langsomme svar, manglende data og fejl godt nok. Derudover er der også udfordringer med performance på platformen og ift. data så indeholder datamodellen gentagne oplysninger. Til sidst er tilmeldingsflowet kun påbegyndt, hvilket betyder at tilmelding af og forbindelse til de valgte events ikke registreres optimalt. Fokus har været at optimere siderne så brugeroplevelsen, designet af platformen, accessibility mm. forbedres og brugerne samt andre udviklere har bedre mulighed for at benytte og arbejde med platformen.",
+      ],
+    },
+    {
+      title: "Audit-metode — 13 optimeringer",
+      paragraphs: [
+        "For at finde frem til de relevante optimeringer, udviklede jeg et audit med kategorierne: fund og evidens, konsekvens, forslag, prioritering og verifikation. På baggrund af det kunne jeg gennemgå platformen og dele de forskellige optimeringer ud på diverse kategorier. Der blev samlet set fundet 13 optimeringer, dog med forskellige prioriteringer.",
+      ],
+    },
+    {
+      title: "Forretningspotentiale og værdi",
+      paragraphs: [
+        "Ift. forretningspotentiale så er optimeringerne med til at sikre flere gennemførte tilmeldinger, mere aktivitet og flere brugere samt bedre anmeldelse af platformen. For udviklerne betyder det færre fejl, bedre overblik og struktur, hurtigere eksekvering og effektiv fejlfinding.",
+        "For brugerne betyder det en mere gnidningsfri oplevelse, bedre visuelt overblik, hurtigere rejse gennem hjemmesiden, bredere brugergruppe og tilfredsstillende feedback, der sikrer en garanteret tilmelding.",
+      ],
+    },
+  ],
+  audits: [
+    {
+      title: "Gentagende data",
+      description:
+        "Før blev der hentet data fra Supabase uden at blive fordelt på relaterede tabeller. Dette resulterede i en uoverskuelig supabase med en masse data samlet et sted og en kode uden en præcis sti til dataen. I Supabase er dataen delt ud i tre tabeller og koden er ændret i navngivning så dataen nu findes i ”venues”, ”registrations” samt ”events” tabellerne.",
+      image: `${import.meta.env.BASE_URL}audit-1.jpg`,
+      alt: "Sammenligning af React-koden før og efter opdeling i tre relaterede Supabase-tabeller: registrations, events og venues.",
+    },
+    {
+      title: "Tilmeldingsflow",
+      description:
+        "Før kunne brugerne ikke tilmelde sig de forskellige events, hvilket resulterede i, at brugerne ikke var garanteret at deltage i de events de ønskede. Ift. arrangørerne så havde de ikke et ordentligt overblik over deltagerne, og hvilke events de var tilmeldt. Løsningen på dette var at få lavet en tydelige feedback succes-besked samt registreringer i Supabase så der kunne laves en forbindelse mellem deltager og event.",
+      image: `${import.meta.env.BASE_URL}audit-2.jpg`,
+      alt: "Tilmeldingsformularen før og efter med bekræftelsen Du er nu tilmeldt og live deltagerliste for arrangørerne.",
+    },
+    {
+      title: "Tilmeldingsmodal",
+      description:
+        "Før var guiden, ift. hvad der gik galt i inputfeltet for brugerne ret utydelig. Hvis man ville skrive sig op til et event, fik man ikke noget feedback på, hvad der skulle udfyldes i inputfelterne. Løsningen på dette var at kode en tydelig feedback der, giver forståelig hjælp, rigtig input-type og konkret fejl + forbindelse.",
+      image: `${import.meta.env.BASE_URL}audit-3.jpg`,
+      alt: "Tilmeldingsformularen før og efter med validering, hjælpetekst, aria-invalid og fejlbeskeden Skriv en gyldig e-mailadresse.",
+    },
+  ],
+  auditsNote: "Alle audits kan findes ved at klikke på Audits knappen i toppen af siden.",
+  liveViews: [
+    {
+      title: "Eventside med relateret venue-data",
+      image: `${import.meta.env.BASE_URL}mellemrum-event.png`,
+      alt: "Mellemrums eventside for Lyd mellem husene med dato, sted hentet fra venues-tabellen, link til venue og pris.",
+    },
+    {
+      title: "Arrangøroverblik over tilmeldinger",
+      image: `${import.meta.env.BASE_URL}mellemrum-tilmeldinger.png`,
+      alt: "Arrangøroversigten i Mellemrum med live tilmeldinger fra Supabase, tilknyttet event, dato og status.",
+    },
+  ],
+  nextSteps:
+    "Næste skridt for Mellemrum er endnu mere optimering da platformen stadig indeholder småfejl såsom passende navngivning af labels, bedre kontrast mellem farver, stresstest ift. antal events, der i fremtiden kunne tilføjes og meget mere. Dette er fravalg jeg også har været nødt til ikke at prioritere højt, eftersom de andre optimeringer har været vigtigere i min optik.",
+};
+
+export const hoomie = {
+  slug: "hoomie",
+  category: "Webapp til bofæller",
+  title: "Hoomie",
+  year: "2026",
+  summary:
+    "Webapp i mobil-first design, som samler opgaver, indkøb og planer under samme tag.",
+  description:
+    "Hoomie er en app, der hjælper roommates med at organisere deres hverdag og holde styr på opgaver, indkøb, planer m.m. Redigér, slet og tilføj opgaver, og få et overblik over, hvem der har gjort hvad. Appen er bygget med React og Vite, og er hostet på GitHub Pages.",
+  tags: [
+    "React & Vite",
+    "Web Application",
+    "CRUD",
+    "Figma",
+    "React Router",
+    "Supabase",
+  ],
+  image: `${import.meta.env.BASE_URL}hoomie-mockup.jpg`,
+  phonesImage: `${import.meta.env.BASE_URL}hoomie-phones-mockup.jpg`,
+  links: [
+    {
+      label: "Udforsk projekt",
+      href: "https://sebbbenator.github.io/hoomie/",
+    },
+    {
+      label: "GitHub repository",
+      href: "https://github.com/Sebbbenator/hoomie",
+    },
+  ],
+  appScreens: [
+    {
+      title: "Opgaver",
+      caption: "Normale og planlagte opgaver opdelt på rum med point for hver gennemført opgave.",
+      image: `${import.meta.env.BASE_URL}hoomie-opgave-screen.png`,
+      alt: "Hoomies opgaveskærm med mintgrøn top, rumfiltre og pointbaseret opgaveliste.",
+    },
+    {
+      title: "Indkøb",
+      caption: "Fælles indkøbsliste med mængder og hurtig tilføjelse af nye varer.",
+      image: `${import.meta.env.BASE_URL}hoomie-indkoeb-screen.png`,
+      alt: "Hoomies indkøbsskærm med gul top og fælles indkøbsliste for bofællesskabet.",
+    },
+    {
+      title: "Kalender",
+      caption: "Fælles ugeoversigt med begivenheder og planlagte opgaver samlet ét sted.",
+      image: `${import.meta.env.BASE_URL}hoomie-kalender-screen.png`,
+      alt: "Hoomies kalenderskærm med orange top, ugeoversigt, begivenheder og planlagte opgaver.",
+    },
+    {
+      title: "Profil",
+      caption: "Personligt overblik med pointniveau, historik, milepæle og notifikationer.",
+      image: `${import.meta.env.BASE_URL}hoomie-profil-screen.png`,
+      alt: "Hoomies profilskærm med blå top, maskot, niveauindikator, historik og notifikationer.",
+    },
+  ],
+  designSteps: [
+    {
+      title: "Moodboard",
+      image: `${import.meta.env.BASE_URL}hoomie-moodboard.svg`,
+      alt: "Hoomies moodboard med inspiration til farver, typografi og en legende mobil-first stil.",
+    },
+    {
+      title: "Styletile",
+      image: `${import.meta.env.BASE_URL}hoomie-styletile.svg`,
+      alt: "Hoomies styletile med mørke overflader, farvekodede sektioner, typografi og UI-komponenter.",
+    },
+    {
+      title: "Informationsarkitektur",
+      image: `${import.meta.env.BASE_URL}hoomie-info-attention.svg`,
+      alt: "Overblik over Hoomies informationsarkitektur og opmærksomhedshierarki.",
+    },
+  ],
+};
+
 const projects = [
   appleInsights,
   laRouge,
-  {
-    slug: "vuuh",
-    category: "Onboarding i Shopify",
-    title: "Vuuh",
-    year: "2026",
-    summary: "Optimering af onboadring for Shopify applikationen Vuuh.",
-    description:
-      "Vuuh er en Shopify applikation, der hjælper e-commerce virksomheder med at håndtere deres produktdata. Fokus har været at optimere deres onboarding flow, så oplevelsen for brugerne bliver mere intuitivt og brugervenligt.",
-    tags: [
-      "Figma",
-      "Optimization",
-      "Onboarding",
-      "UI/UX design",
-      "Prototyping",
-      "Lottie",
-    ],
-    image: `${import.meta.env.BASE_URL}vuuh-mockup.jpg`,
-    detailImages: [`${import.meta.env.BASE_URL}vuuh-mockup.jpg`],
-    links: [
-      {
-        label: "Udforsk projekt",
-        href: "https://www.figma.com/design/reqZjXUxZJj8l2q5l9sjf9/Case-2---3.-Semester?node-id=2137-198&t=E2AvjwVOxQBOffVM-1",
-      },
-      {
-        label: "Figma prototype",
-        href: "https://www.figma.com/proto/reqZjXUxZJj8l2q5l9sjf9/Case-2---3.-Semester?node-id=2428-9026&viewport=1217%2C362%2C0.21&t=rFFT8OpWSnVChdUw-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=2428%3A9026&page-id=2137%3A198",
-      },
-      {
-        label: "UX Audit summary",
-        href: "https://www.figma.com/deck/1ZUGhZqIVvQELxucBe6Jci",
-      },
-    ],
-    content: [
-      {
-        type: "image",
-        src: `${import.meta.env.BASE_URL}vuuh-mockup.jpg`,
-      },
-      {
-        type: "text",
-        text: "Anden case ud af de tre handler om optimeringen af onbordingsflowet for Vuuh. Udfordringen hos Vuuh er, at den nuværende onboardingsoplevelse for førstegangsbrugere ikke virker gnidningsfrit eller intuitivt og der derfor kan opstå misforståelser og frafald i rejsen. Udfordringen i Vuuh handler altså ikke om, hvorvidt brugeren kan udføre de enkelte handlinger, men om hvorvidt brugeren forstår, hvad næste skridt er, hvorfor det skal udføres og om systemet har registeret handlingen korrekt. I forbindelse med onboardingen er der også opstillet to forskellige målgrupper, hvor løsningen gerne skulle være simpel nok for målgruppen der primært arbejder med den fysiske butik, uden at blive for langsom eller begrænset for målgruppen der primært arbejder med e-commerce. Fokus har været på at analysere, redesigne og kvalificere onboardingsoplevelsen hos Vuuh og formålet med opgaven er derfor at forbedre oplevelsen, som gerne skulle resultere i en positiv indflydelse på Vuuhs konvention og kommercielle vækst.",
-      },
-      {
-        type: "image",
-        src: `${import.meta.env.BASE_URL}vuuh-front-page.jpg`,
-      },
-      {
-        type: "text",
-        text: "På tværs af den Heuristiske Evaluering, Cognitive Walkthrough og Finding Cards er det tydeligt at de kritiske problemer er som følger: Vuuh fortæller ikke konsekvent brugeren, hvor de er, hvad næste skridt er, hvorfor det skal gøres og om handlingen var en succes. Prioriteringen i dette projekt har derfor været at udvikle en guide/onboarding der sørger for, at førstegangsbrugeren kommer igennem processen fra start til slut. Dette sørger også for, at begge målgrupper er med, eftersom målgruppen med den fysiske butik bliver guidet igennem uden mulighed for at begå fejl eller komme på et sidespor samtidig med, at målgruppen der primært arbejder med e-commerce har mulighed for at springe onboardingen over med f.eks. ”I’ll do this later” eller ”Go to dashboard” knapperne.",
-      },
-      {
-        type: "image",
-        src: `${import.meta.env.BASE_URL}vuuh-steps.jpg`,
-      },
-      {
-        type: "text",
-        text: "Det er vigtigt at brugeren har et visuelt anker som de hele tiden kan finde og genkender, der viser dem, hvor de er i onboarding-processen. Med progress trackeren undgås forvirring om brugerens næste step, og hvilke steps de succesfuldt har udført. Det skal være visuelt tydeligt, hvilke skridt i onboarding-processen brugeren allerede har gennemført, som matcher Progress Trackeren. Derfor er f.eks. komponenten ”connect to Shopify” også gjort grå efter processen. Succes og fejlbeskeder er også vigtige for brugerens rejse gennem Vuuhs onboarding så pop up beskeder/system respons er også blevet tilføjet. Derudover skal brugeren også, gennem processen, opdateres på, at specifikke handlinger loader, lykkedes eller fejlede ved hjælp af loading og states. Når brugeren er færdig med onboardingen skal de selv udforske resten af Vuuh ved hjælp af små scopede in-context guidance til prioriterede sider. Udover design er der også tænkt autofill ift. den data der skal bruges for at forbinde til Shopify. En forbedring der sikrer, at dataen bliver udfyldt korrekt, men også hurtigere så brugeren sparer tid.",
-      },
-      {
-        type: "image",
-        src: `${import.meta.env.BASE_URL}vuuh-components.jpg`,
-      },
-      {
-        type: "text",
-        text: "De nye optimeringer er specifikt valgte samt prioriteret da de konkret resulterer i en klar og tydelig retning for brugeren da de nu hele tiden ved, hvad næste handling er. Dermed er der også tydelig feedback da systemet hele tiden viser om en handling lykkedes. Derudover ved brugeren nu også, at de skal trykke videre fra Shopify for at forbinde til Vuuh. Optimeringerne skulle gerne være med til at skabe værdi for både Vuuh og deres kunder. Kunderne får en gnidningsfri og intuitiv oplevelse, der sparer deres kunder for tid. Vuuh reducerer også henvendelser fra deres kunder ift. de problemer og fejl, der kunne opstå, samt sparer tid og penge på teknisk support. Dette kunne dermed også sikre Vuuh endnu flere tilmeldinger.",
-      },
-      {
-        type: "text",
-        text: "Næste skridt vil være at teste, om first-time users faktisk kan gennemføre onboarding uden hjælp og forstå sammenhængen mellem Shopify, Vuuh og produktdata. På den måde kan man finde frem til om optimeringerne har gjort en forskel eller om der skal optimeres yderligere eller på andre måder.",
-      },
-    ],
-  },
-  {
-    slug: "mellemrum",
-    category: "UX og tilgængelighed",
-    title: "Mellemrum",
-    year: "2026",
-    summary:
-      "Optimering af eventplatformen Mellemrum, med fokus på brugeroplevelse, design, accessibility mm.",
-    description:
-      "Mellemrum er en eventplatform, der tilbyder en bred vifte af events og oplevelser. Fokus har været at optimere siderne så brugeroplevelsen, designet af platformen, accessibility mm. forbedres og brugerne samt andre udviklere har bedre mulighed for at udforske og arbejde med platformen.",
-    tags: [
-      "React",
-      "Optimization",
-      "CRUD",
-      "Accessibility",
-      "Supabase",
-      "Backend",
-    ],
-    image: `${import.meta.env.BASE_URL}mellemrum-mockup.jpg`,
-    detailImages: [`${import.meta.env.BASE_URL}mellemrum-mockup.jpg`],
-    links: [
-      {
-        label: "Udforsk projekt",
-        href: "https://25maae.github.io/mellemrum/",
-      },
-      {
-        label: "GitHub repository",
-        href: "https://github.com/25maae/mellemrum",
-      },
-      {
-        label: "Udforsk projekt før ændringerne",
-        href: "https://cederdorff.com/mellemrum/",
-      },
-      {
-        label: "Audits",
-        href: "https://docs.google.com/document/d/1DYcFQU7pyaRJMI1kW5dCOu6093KDgnA9AGXUL9N-YHM/edit?usp=sharing",
-      },
-    ],
-    content: [
-      {
-        type: "image",
-        src: `${import.meta.env.BASE_URL}mellemrum-mockup.jpg`,
-      },
-      {
-        type: "text",
-        text: "Første case ud af tre handler om lokal kultur- og eventplatformen Mellemrum, en eventplatform, hvor brugere kan finde og tilmelde sig koncerter, talks, workshops og andre arrangementer. Udfordringen i dette tilfælde har været, at virksomheden har udviklet en react-prototype, med grundlæggende funktionalitet, dog bygget lidt for hurtigt for at afprøve idéen. Koden er altså derfor vanskelig at videreudvikle, brugeroplevelsen er ikke altid konsistent, og løsningen håndterer ikke langsomme svar, manglende data og fejl godt nok. Derudover er der også udfordringer med performance på platformen og ift. data så indeholder datamodellen gentagne oplysninger. Til sidst er tilmeldingsflowet kun påbegyndt, hvilket betyder at tilmelding af og forbindelse til de valgte events ikke registreres optimalt. Fokus har været at optimere siderne så brugeroplevelsen, designet af platformen, accessibility mm. forbedres og brugerne samt andre udviklere har bedre mulighed for at benytte og arbejde med platformen.",
-      },
-      {
-        type: "text",
-        text: "For at finde frem til de relevante optimeringer, udviklede jeg et audit med kategorierne: fund og evidens, konsekvens, forslag, prioritering og verifikation. På baggrund af det kunne jeg gennemgå platformen og dele de forskellige optimeringer ud på diverse kategorier. Der blev samlet set fundet 13 optimeringer, dog med forskellige prioriteringer.",
-      },
-      {
-        type: "heading",
-        text: "Audits",
-      },
-      {
-        type: "subheading",
-        text: "Audit 1 - Gentagende data",
-      },
-      {
-        type: "text",
-        text: "Før blev der hentet data fra Supabase uden at blive fordelt på relaterede tabeller. Dette resulterede i en uoverskuelig supabase med en masse data samlet et sted og en kode uden en præcis sti til dataen. I Supabase er dataen delt ud i tre tabeller og koden er ændret i navngivning så dataen nu findes i ”venues”, ”registrations” samt ”events” tabellerne.",
-      },
-      {
-        type: "image",
-        src: `${import.meta.env.BASE_URL}audit-1.jpg`,
-      },
-      {
-        type: "subheading",
-        text: "Audit 2 - Tilmeldingsflow",
-      },
-      {
-        type: "text",
-        text: "Før kunne brugerne ikke tilmelde sig de forskellige events, hvilket resulterede i, at brugerne ikke var garanteret at deltage i de events de ønskede. Ift. arrangørerne så havde de ikke et ordentligt overblik over deltagerne, og hvilke events de var tilmeldt. Løsningen på dette var at få lavet en tydelige feedback succes-besked samt registreringer i Supabase så der kunne laves en forbindelse mellem deltager og event.",
-      },
-      {
-        type: "image",
-        src: `${import.meta.env.BASE_URL}audit-2.jpg`,
-      },
-      {
-        type: "subheading",
-        text: "Audit 3 - Tilmeldingsmodal",
-      },
-      {
-        type: "text",
-        text: "Før var guiden, ift. hvad der gik galt i inputfeltet for brugerne ret utydelig. Hvis man ville skrive sig op til et event, fik man ikke noget feedback på, hvad der skulle udfyldes i inputfelterne. Løsningen på dette var at kode en tydelig feedback der, giver forståelig hjælp, rigtig input-type og konkret fejl + forbindelse.",
-      },
-      {
-        type: "image",
-        src: `${import.meta.env.BASE_URL}audit-3.jpg`,
-      },
-      {
-        type: "text",
-        text: "Alle audits kan findes ved at klikke på Audits knappen i toppen af siden.",
-      },
-      {
-        type: "text",
-        text: "Ift. forretningspotentiale så er optimeringerne med til at sikre flere gennemførte tilmeldinger, mere aktivitet og flere brugere samt bedre anmeldelse af platformen. For udviklerne betyder det færre fejl, bedre overblik og struktur, hurtigere eksekvering og effektiv fejlfinding. For brugerne betyder det en mere gnidningsfri oplevelse, bedre visuelt overblik, hurtigere rejse gennem hjemmesiden, bredere brugergruppe og tilfredsstillende feedback, der sikrer en garanteret tilmelding.",
-      },
-      {
-        type: "text",
-        text: "Næste skridt for Mellemrum er endnu mere optimering da platformen stadig indeholder småfejl såsom passende navngivning af labels, bedre kontrast mellem farver, stresstest ift. antal events, der i fremtiden kunne tilføjes og meget mere. Dette er fravalg jeg også har været nødt til ikke at prioritere højt, eftersom de andre optimeringer har været vigtigere i min optik.",
-      },
-    ],
-  },
-  {
-    slug: "hoomie",
-    category: "Webapp til bofæller",
-    title: "Hoomie",
-    year: "2026",
-    summary:
-      "Webapp i mobil-first design, som samler opgaver, indkøb og planer under samme tag.",
-    description:
-      "Hoomie er en app, der hjælper roommates med at organisere deres hverdag og holde styr på opgaver, indkøb, planer m.m. Redigér, slet og tilføj opgaver, og få et overblik over, hvem der har gjort hvad. Appen er bygget med React og Vite, og er hostet på GitHub Pages.",
-    tags: [
-      "React & Vite",
-      "Web Application",
-      "CRUD",
-      "Figma",
-      "React Router",
-      "Supabase",
-    ],
-    image: `${import.meta.env.BASE_URL}hoomie-mockup.jpg`,
-    detailImages: [
-      `${import.meta.env.BASE_URL}hoomie-mockup.jpg`,
-      `${import.meta.env.BASE_URL}hoomie-phones-mockup.jpg`,
-      `${import.meta.env.BASE_URL}hoomie-info-attention.svg`,
-      `${import.meta.env.BASE_URL}hoomie-styletile.svg`,
-      `${import.meta.env.BASE_URL}hoomie-moodboard.svg`,
-    ],
-    links: [
-      {
-        label: "Udforsk projekt",
-        href: "https://sebbbenator.github.io/hoomie/",
-      },
-      {
-        label: "GitHub repository",
-        href: "https://github.com/Sebbbenator/hoomie",
-      },
-    ],
-  },
+  vuuh,
+  mellemrum,
+  hoomie,
   {
     slug: "wanted-archives",
     category: "Webshop til tøj og accessories",
