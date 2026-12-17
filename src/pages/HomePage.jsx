@@ -29,8 +29,8 @@ function HomePage({ listView, setListView }) {
         <div className="portrait" aria-hidden="true">
           <img
             className="portrait-image"
-            src="/portrait-lossless.webp"
-            srcSet={`${portraitSmall} 768w, /portrait-lossless.webp 1198w`}
+            src={`${import.meta.env.BASE_URL}portrait-lossless.webp`}
+            srcSet={`${portraitSmall} 768w, ${import.meta.env.BASE_URL}portrait-lossless.webp 1198w`}
             sizes="(max-width: 700px) 90vw, clamp(46vw, 84svh, 61vw)"
             width="1198"
             height="1313"
