@@ -1,5 +1,5 @@
 import { useId, useRef, useState } from "react";
-import { Link } from "react-router";
+import { useLenis } from "/utils/lenis";
 import LinkArrow from "./LinkArrow";
 import ProjectImage from "./ProjectImage";
 import "./CaseStudy.css";
@@ -74,6 +74,17 @@ export function CaseGallery({ heading, steps, sizes, width, height, enlarge = fa
 
 export default function CaseStudy({ project, title = project.title, coverAlt, label = "Værktøjer", children }) {
   const [primary, ...resources] = project.links ?? [];
+  const lenis = useLenis();
+
+  function handleScrollTop(event) {
+    event.preventDefault();
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (lenis) {
+      lenis.scrollTo(0, { immediate: reduceMotion });
+    } else {
+      window.scrollTo({ top: 0, behavior: reduceMotion ? "instant" : "smooth" });
+    }
+  }
 
   return (
     <article className="study" data-project={project.slug}>
@@ -110,7 +121,9 @@ export default function CaseStudy({ project, title = project.title, coverAlt, la
       {children}
 
       <nav className="study-end" aria-label="Projektnavigation">
-        <Link to="/#projekter"><LinkArrow /> Tilbage til projekter</Link>
+        <a className="back-to-top" href="#top" onClick={handleScrollTop}>
+          Til toppen <LinkArrow />
+        </a>
         {primary && <ProjectLink link={primary} />}
       </nav>
     </article>

@@ -1,15 +1,22 @@
-import { Link, NavLink, Outlet } from "react-router";
+import { Link, Outlet, useLocation } from "react-router";
 import LinkArrow from "./LinkArrow";
 import "./LookbookLayout.css";
 
 export default function LookbookLayout() {
+  const { pathname } = useLocation();
+  const isHome = pathname === "/";
+
   return (
     <div className="lookbook" id="top">
       <nav className="lookbook-nav" aria-label="Primær navigation">
-        <Link className="monogram" to="/" aria-label="Forside">Æ</Link>
-        <Link to="/#projekter">Projekter</Link>
-        <NavLink to="/about">Om mig</NavLink>
-        <Link to="/#kontakt">Kontakt <LinkArrow /></Link>
+        {isHome ? (
+          <Link className="nav-about" to="/about">Om mig</Link>
+        ) : (
+          <Link className="nav-back" to="/">
+            <LinkArrow />
+            Forside
+          </Link>
+        )}
       </nav>
       <main>
         <Outlet />

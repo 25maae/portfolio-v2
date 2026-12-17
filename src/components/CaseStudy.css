@@ -303,10 +303,6 @@ html:has(.study-zoom[open]) {
   padding-block: clamp(1.5rem, 3vw, 5rem);
 }
 
-.study-end a:first-child svg {
-  rotate: -135deg;
-}
-
 @media (prefers-reduced-motion: no-preference) {
   .study-cover {
     animation: portrait-in .55s var(--ease-out);
@@ -318,10 +314,6 @@ html:has(.study-zoom[open]) {
 
   .study-controls button {
     transition: color .25s ease;
-  }
-
-  .study-end a:first-child:is(:hover, :focus-visible) svg {
-    translate: -.18em 0;
   }
 }
 
@@ -407,5 +399,6 @@ html:has(.study-zoom[open]) {
   .study-end {
     font-size: clamp(.82rem, 3.85vw, 1.125rem);
     flex-wrap: wrap;
+    row-gap: .5rem;
   }
 }

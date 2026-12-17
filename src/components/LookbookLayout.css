@@ -58,19 +58,25 @@ body:has(.lookbook) {
   gap: .3em;
 }
 
-.lookbook-nav a:last-child,
+.lookbook-nav .nav-about,
 .contact-row a:last-child {
   margin-left: auto;
 }
 
-.lookbook-nav .monogram {
-  font: italic 600 clamp(2.4rem, 4vw, 5rem)/1 "Times New Roman", Times, serif;
-  letter-spacing: -.08em;
-  padding-right: .18em;
+.lookbook-nav .nav-back {
+  gap: .45em;
+}
+
+.lookbook-nav .nav-back svg {
+  rotate: -135deg;
+}
+
+.back-to-top svg {
+  rotate: -45deg;
 }
 
 .lookbook-nav a[aria-current="page"],
-.lookbook-nav a:not(.monogram):hover,
+.lookbook-nav a:hover,
 .contact-row a:not(.email-link):hover {
   text-decoration: underline;
   text-underline-offset: .3em;
@@ -100,6 +106,14 @@ body:has(.lookbook) {
 
   .lookbook a:is(:hover, :focus-visible) svg {
     translate: .12em -.12em;
+  }
+
+  .lookbook .nav-back:is(:hover, :focus-visible) svg {
+    translate: -.18em 0;
+  }
+
+  .lookbook .back-to-top:is(:hover, :focus-visible) svg {
+    translate: 0 -.12em;
   }
 }
 
