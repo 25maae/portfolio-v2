@@ -24,22 +24,8 @@
   mask-composite: intersect;
 }
 
-[data-project="la-rouge-doccasion"] .study-details,
-[data-project="la-rouge-doccasion"] .study-details :is(ul, div) {
-  flex-wrap: wrap;
-  gap: .75rem 2vw;
-}
-
-.rouge-intro {
-  align-items: start;
-}
-
 .rouge-intro .study-image {
-  align-self: start;
-  position: sticky;
-  top: clamp(2rem, 5svh, 4rem);
   aspect-ratio: 4 / 3;
-  overflow: hidden;
 }
 
 .rouge-intro img {
@@ -52,154 +38,10 @@
   translate: -48.7% -42.5%;
 }
 
-.rouge-accordion {
-  margin-top: 2em;
-}
-
-.rouge-accordion-item {
-  border-top: 1px solid var(--rule);
-}
-
-.rouge-accordion-item h3 {
-  margin: 0;
-  font: inherit;
-  color: var(--paper);
-}
-
-.rouge-accordion-item button {
-  display: flex;
-  width: 100%;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  min-height: 44px;
-  padding: .85em 0;
-  background: none;
-  border: 0;
-  color: var(--paper);
-  font: inherit;
-  font-size: var(--copy-size);
-  text-align: left;
-  cursor: pointer;
-}
-
-.rouge-accordion-icon {
-  font-size: 1.25em;
-  line-height: 1;
-  color: var(--muted);
-}
-
-.rouge-accordion-item[data-open] .rouge-accordion-icon,
-.rouge-accordion-item button:hover .rouge-accordion-icon {
-  color: var(--paper);
-}
-
-.rouge-accordion-panel {
-  display: grid;
-  grid-template-rows: 0fr;
-  opacity: 0;
-}
-
-.rouge-accordion-item[data-open] .rouge-accordion-panel {
-  grid-template-rows: 1fr;
-  opacity: 1;
-}
-
-.rouge-accordion-panel > div {
-  overflow: hidden;
-}
-
-.rouge-accordion-panel p {
-  margin: 0 0 1.15em;
-}
-
-.shop-comparison {
-  display: block;
-}
-
-.shop-toolbar,
-.shop-toolbar div {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: clamp(1rem, 2vw, 3rem);
-}
-
-.shop-toolbar button {
-  background: none;
-  border: none;
-  padding: 0;
-  color: var(--muted);
-  cursor: pointer;
-  min-height: 44px;
-  font-size: clamp(1rem, 1.6vw, 3rem);
-}
-
-.shop-toolbar button:is([aria-pressed="true"], :hover) {
-  color: var(--paper);
-  text-decoration: underline;
-  text-underline-offset: .3em;
-}
-
-#shop-pages {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.6vw;
-  margin-top: clamp(1.5rem, 3vw, 4rem);
-}
-
-.shop-comparison figure {
-  margin: 0;
-}
-
-.shop-comparison figcaption {
-  font-size: var(--copy-size);
-  margin-top: .75em;
-}
-
 /* 1440 × 1024 (45:32) desktop viewports for both Before and After screens. */
-.shop-screen {
-  position: relative;
-  aspect-ratio: 45 / 32;
-  overflow: hidden;
-  background: var(--paper);
-}
-
-.shop-screen img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top center;
-}
-
-.shop-screen img:last-child[aria-hidden="true"] {
-  opacity: 0;
-}
-
-.rouge-outlook {
-  align-items: baseline;
-}
-
-.rouge-outlook p {
-  margin: 0;
-}
-
-.rouge-outlook a {
-  margin-top: 1em;
-  font-size: var(--copy-size);
-  border-bottom: 1px solid var(--rule);
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .rouge-accordion-panel {
-    transition: grid-template-rows .3s ease, opacity .25s ease;
-  }
-
-  .shop-screen img:last-child {
-    transition: opacity .32s ease;
-  }
+.rouge-comparison {
+  --screen-ratio: 45 / 32;
+  --screen-position: top center;
 }
 
 @media (max-width: 700px) {
@@ -215,31 +57,5 @@
     mask-image:
       linear-gradient(transparent, #000 29%, #000 72%, transparent),
       linear-gradient(125deg, #0002 10%, #000 47%, #000 56%, #0004 90%);
-  }
-
-  [data-project="la-rouge-doccasion"] .study-details :is(ul, div) {
-    gap: .5rem 1rem;
-  }
-
-  .rouge-intro .study-image {
-    position: relative;
-    top: auto;
-  }
-
-  #shop-pages {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 1.75rem;
-  }
-
-  .shop-toolbar {
-    position: sticky;
-    top: 0;
-    z-index: 1;
-    padding-block: .5rem;
-    background: var(--ink);
-  }
-
-  .shop-toolbar h2 {
-    font-size: min(9vw, 3rem);
   }
 }

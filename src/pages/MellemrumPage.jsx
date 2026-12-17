@@ -1,61 +1,13 @@
-import { useId, useRef, useState } from "react";
-import CaseStudy, { ProjectLink } from "../components/CaseStudy";
+import { useId, useState } from "react";
+import CaseStudy, { ImageZoom, ProjectLink, StudyAccordion } from "../components/CaseStudy";
 import LinkArrow from "../components/LinkArrow";
 import ProjectImage from "../components/ProjectImage";
 import { mellemrum as project } from "../data/projects";
 import "./MellemrumPage.css";
 
-function BackgroundAccordion({ items }) {
-  const [openIndex, setOpenIndex] = useState(null);
-  const baseId = useId();
-
-  return (
-    <div className="mellemrum-accordion">
-      {items.map(({ title, paragraphs }, index) => {
-        const isOpen = openIndex === index;
-        const panelId = `${baseId}-panel-${index}`;
-        const buttonId = `${baseId}-button-${index}`;
-
-        return (
-          <div className="mellemrum-accordion-item" key={title} data-open={isOpen || undefined}>
-            <h3>
-              <button
-                id={buttonId}
-                type="button"
-                aria-expanded={isOpen}
-                aria-controls={panelId}
-                onClick={() => setOpenIndex(isOpen ? null : index)}
-              >
-                <span>{title}</span>
-                <span className="mellemrum-accordion-icon" aria-hidden="true">
-                  {isOpen ? "−" : "+"}
-                </span>
-              </button>
-            </h3>
-            <div
-              id={panelId}
-              role="region"
-              aria-labelledby={buttonId}
-              className="mellemrum-accordion-panel"
-              inert={!isOpen || undefined}
-            >
-              <div>
-                {paragraphs.map((text) => (
-                  <p key={text}>{text}</p>
-                ))}
-              </div>
-            </div>
-          </div>
-        );
-      })}
-    </div>
-  );
-}
-
 function AuditShowcase() {
   const [selected, setSelected] = useState(0);
   const id = useId();
-  const dialog = useRef(null);
   const current = project.audits[selected];
 
   return (
@@ -83,7 +35,7 @@ function AuditShowcase() {
         </div>
       </div>
 
-      <div className="study-preview mellemrum-audit-preview" id={`${id}-preview`} aria-live="polite">
+      <div className="study-preview mellemrum-audit-preview" id={`${id}-preview`}>
         {project.audits.map((audit, index) => (
           <ProjectImage
             key={audit.image}
@@ -95,36 +47,13 @@ function AuditShowcase() {
             loading="lazy"
           />
         ))}
-        <button
-          type="button"
-          aria-label={`Forstør Audit ${selected + 1}: ${current.title}`}
-          onClick={() => dialog.current.showModal()}
-        >
-          <svg
-            width="20"
-            height="20"
-            viewBox="0 0 20 20"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.5"
-            aria-hidden="true"
-          >
-            <path d="M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5" />
-          </svg>
-        </button>
+        <ImageZoom
+          src={current.image}
+          alt={current.alt}
+          title={`Audit ${selected + 1} — ${current.title}`}
+          label={`Forstør Audit ${selected + 1}: ${current.title}`}
+        />
       </div>
-
-      <dialog ref={dialog} className="study-zoom" aria-label={`Audit ${selected + 1}: ${current.title}`} data-lenis-prevent="">
-        <form method="dialog">
-          Audit {selected + 1} — {current.title}
-          <button type="submit">
-            Luk <span aria-hidden="true">×</span>
-          </button>
-        </form>
-        <div>
-          <ProjectImage src={current.image} alt={current.alt} loading="lazy" />
-        </div>
-      </dialog>
     </section>
   );
 }
@@ -135,11 +64,11 @@ export default function MellemrumPage() {
       project={project}
       coverAlt="Mellemrum eventplatformen på en iMac"
     >
-      <section className="study-section mellemrum-intro">
+      <section className="study-section study-intro-sticky mellemrum-intro" aria-labelledby="mellemrum-intro-heading">
         <div>
-          <h2>Fra hurtig prototype til stabil platform</h2>
+          <h2 id="mellemrum-intro-heading">Fra hurtig prototype til stabil platform</h2>
           <p>{project.description}</p>
-          <BackgroundAccordion items={project.background} />
+          <StudyAccordion items={project.background} />
         </div>
         <div className="study-image">
           <ProjectImage
@@ -155,9 +84,7 @@ export default function MellemrumPage() {
       <AuditShowcase />
 
       <section className="study-section mellemrum-live" aria-labelledby="mellemrum-live-heading">
-        <div className="mellemrum-live-header">
-          <h2 id="mellemrum-live-heading">Platformen i praksis</h2>
-        </div>
+        <h2 id="mellemrum-live-heading">Platformen i praksis</h2>
         <div className="mellemrum-live-grid">
           {project.liveViews.map((view) => (
             <figure key={view.title}>
@@ -176,8 +103,8 @@ export default function MellemrumPage() {
         </div>
       </section>
 
-      <section className="study-section mellemrum-outlook">
-        <h2>Næste skridt</h2>
+      <section className="study-section study-outlook" aria-labelledby="mellemrum-outlook-heading">
+        <h2 id="mellemrum-outlook-heading">Næste skridt</h2>
         <div>
           <p>{project.nextSteps}</p>
           <ProjectLink link={project.auditsLink} />

@@ -12,92 +12,16 @@
   mask-composite: intersect;
 }
 
-[data-project="mellemrum"] .study-details,
-[data-project="mellemrum"] .study-details :is(ul, div) {
-  flex-wrap: wrap;
-  gap: .75rem 2vw;
-}
-
-.mellemrum-intro {
-  align-items: start;
-}
-
 .mellemrum-intro .study-image {
-  align-self: start;
-  position: sticky;
-  top: clamp(2rem, 5svh, 4rem);
   aspect-ratio: 1900 / 944;
-  overflow: hidden;
   background: #173a2c;
 }
 
 .mellemrum-intro img {
-  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: top center;
-}
-
-.mellemrum-accordion {
-  margin-top: 2em;
-}
-
-.mellemrum-accordion-item {
-  border-top: 1px solid var(--rule);
-}
-
-.mellemrum-accordion-item h3 {
-  margin: 0;
-  font: inherit;
-  color: var(--paper);
-}
-
-.mellemrum-accordion-item button {
-  display: flex;
-  width: 100%;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  min-height: 44px;
-  padding: .85em 0;
-  background: none;
-  border: 0;
-  color: var(--paper);
-  font: inherit;
-  font-size: var(--copy-size);
-  text-align: left;
-  cursor: pointer;
-}
-
-.mellemrum-accordion-icon {
-  font-size: 1.25em;
-  line-height: 1;
-  color: var(--muted);
-}
-
-.mellemrum-accordion-item[data-open] .mellemrum-accordion-icon,
-.mellemrum-accordion-item button:hover .mellemrum-accordion-icon {
-  color: var(--paper);
-}
-
-.mellemrum-accordion-panel {
-  display: grid;
-  grid-template-rows: 0fr;
-  opacity: 0;
-}
-
-.mellemrum-accordion-item[data-open] .mellemrum-accordion-panel {
-  grid-template-rows: 1fr;
-  opacity: 1;
-}
-
-.mellemrum-accordion-panel > div {
-  overflow: hidden;
-}
-
-.mellemrum-accordion-panel p {
-  margin: 0 0 1.15em;
 }
 
 .mellemrum-audits {
@@ -149,31 +73,10 @@
 }
 
 .mellemrum-live-screen img {
-  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: top left;
-}
-
-.mellemrum-outlook {
-  align-items: baseline;
-}
-
-.mellemrum-outlook p {
-  margin: 0;
-}
-
-.mellemrum-outlook a {
-  margin-top: 1em;
-  font-size: var(--copy-size);
-  border-bottom: 1px solid var(--rule);
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .mellemrum-accordion-panel {
-    transition: grid-template-rows .3s ease, opacity .25s ease;
-  }
 }
 
 @media (max-width: 700px) {
@@ -189,15 +92,6 @@
     mask-image:
       linear-gradient(transparent, #000 29%, #000 72%, transparent),
       linear-gradient(125deg, #0002 10%, #000 47%, #000 56%, #0004 90%);
-  }
-
-  [data-project="mellemrum"] .study-details :is(ul, div) {
-    gap: .5rem 1rem;
-  }
-
-  .mellemrum-intro .study-image {
-    position: relative;
-    top: auto;
   }
 
   .mellemrum-audit-preview {

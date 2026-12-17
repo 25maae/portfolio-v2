@@ -18,12 +18,6 @@
   mask-composite: intersect;
 }
 
-[data-project="to-oel"] .study-details,
-[data-project="to-oel"] .study-details :is(ul, div) {
-  flex-wrap: wrap;
-  gap: .75rem 2vw;
-}
-
 .to-oel-intro .study-image {
   aspect-ratio: 4 / 3;
   overflow: hidden;

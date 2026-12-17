@@ -1,7 +1,6 @@
-import { Navigate, Outlet, Route, Routes, useLocation } from "react-router";
+import { Navigate, Route, Routes, useLocation } from "react-router";
 import { useEffect, useState } from "react";
 import LookbookLayout from "./components/LookbookLayout";
-import Navbar from "./components/Navbar";
 import AboutPage from "./pages/AboutPage";
 import AppleInsightsPage from "./pages/AppleInsightsPage";
 import HomePage from "./pages/HomePage";
@@ -10,7 +9,6 @@ import LaRougePage from "./pages/LaRougePage";
 import MellemrumPage from "./pages/MellemrumPage";
 import MerkurPage from "./pages/MerkurPage";
 import NotFoundPage from "./pages/NotFoundPage";
-import ProjectPage from "./pages/ProjectPage";
 import ToOelPage from "./pages/ToOelPage";
 import VuuhPage from "./pages/VuuhPage";
 import WantedArchivesPage from "./pages/WantedArchivesPage";
@@ -56,13 +54,10 @@ function App() {
           <Route path="/projects/wanted-archives" element={<WantedArchivesPage />} />
           <Route path="/projects/to-oel" element={<ToOelPage />} />
           <Route path="/projects/merkur" element={<MerkurPage />} />
+          <Route path="*" element={<NotFoundPage />} />
         </Route>
         <Route path="/projects" element={<Navigate to="/#projekter" replace />} />
         <Route path="/contact" element={<Navigate to="/#kontakt" replace />} />
-        <Route element={<><Navbar /><main><Outlet /></main></>}>
-          <Route path="/projects/:slug" element={<ProjectPage />} />
-          <Route path="*" element={<NotFoundPage />} />
-        </Route>
       </Routes>
     </ReactLenis>
   );

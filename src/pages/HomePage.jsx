@@ -1,4 +1,5 @@
 import { Link } from "react-router";
+import { useLenis } from "/utils/lenis";
 import LinkArrow from "../components/LinkArrow";
 import ProjectImage from "../components/ProjectImage";
 import projects from "../data/projects";
@@ -6,6 +7,18 @@ import portraitSmall from "../images/portrait-home-768.webp";
 import "./HomePage.css";
 
 function HomePage({ listView, setListView }) {
+  const lenis = useLenis();
+
+  function handleScrollTop(event) {
+    event.preventDefault();
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (lenis) {
+      lenis.scrollTo(0, { immediate: reduceMotion });
+    } else {
+      window.scrollTo({ top: 0, behavior: reduceMotion ? "instant" : "smooth" });
+    }
+  }
+
   return (
     <>
       <section className="cover" aria-label="Introduktion">
@@ -76,13 +89,15 @@ function HomePage({ listView, setListView }) {
         <h2>Lad os kreere sammen.</h2>
         <div className="contact-row">
           <a className="email-link" href="mailto:martinhammerum2@gmail.com">martinhammerum2@gmail.com <LinkArrow /></a>
-          <a href="https://www.linkedin.com/in/martin-%C3%A6rensgaard-a649a026b/" rel="noreferrer" target="_blank">
+          <a href="https://www.linkedin.com/in/martin-%C3%A6rensgaard-a649a026b/" rel="noopener noreferrer" target="_blank">
             LinkedIn <LinkArrow />
           </a>
-          <a href="https://github.com/25maae" rel="noreferrer" target="_blank">
+          <a href="https://github.com/25maae" rel="noopener noreferrer" target="_blank">
             GitHub <LinkArrow />
           </a>
-          <Link className="back-to-top" to="/">Til toppen <LinkArrow /></Link>
+          <a className="back-to-top" href="#top" onClick={handleScrollTop}>
+            Til toppen <LinkArrow />
+          </a>
         </div>
       </footer>
     </>

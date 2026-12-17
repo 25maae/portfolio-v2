@@ -33,7 +33,7 @@ function AppScreensShowcase() {
           {current.caption}
         </p>
       </div>
-      <div className="study-preview hoomie-stage" id={`${id}-stage`} aria-live="polite">
+      <div className="study-preview hoomie-stage" id={`${id}-stage`}>
         {project.appScreens.map((screen, index) => (
           <ProjectImage
             key={screen.image}
@@ -56,9 +56,9 @@ export default function HoomiePage() {
       project={project}
       coverAlt="Hoomie webapp vist på to smartphones med velkomstskærm og forside"
     >
-      <section className="study-section hoomie-intro">
+      <section className="study-section hoomie-intro" aria-labelledby="hoomie-intro-heading">
         <div>
-          <h2>Hverdagen under samme tag</h2>
+          <h2 id="hoomie-intro-heading">Hverdagen under samme tag</h2>
           <p>{project.description}</p>
         </div>
         <div className="study-image">

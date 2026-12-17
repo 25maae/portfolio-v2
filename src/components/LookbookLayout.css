@@ -1,13 +1,4 @@
-body:has(.lookbook) {
-  --ink: #0c0d0e;
-  min-width: 0;
-  background: var(--ink);
-}
-
 .lookbook {
-  --paper: #f3f3f1;
-  --muted: #a7aaae;
-  --rule: #ffffff38;
   --gutter: 3.2vw;
   --portrait-light: #73767a, #252629 56%, var(--ink);
   --ease-out: cubic-bezier(.22, 1, .36, 1);
@@ -26,6 +17,39 @@ body:has(.lookbook) {
   display: flex;
   flex-direction: column;
   flex: 1;
+}
+
+.lookbook main:focus {
+  outline: none;
+}
+
+.skip-link {
+  position: fixed;
+  top: .75rem;
+  left: var(--gutter);
+  z-index: 100;
+  padding: .75rem 1.15rem;
+  background: var(--paper);
+  color: var(--ink);
+  transform: translateY(-200%);
+}
+
+.skip-link:focus-visible {
+  transform: translateY(0);
+  outline: 2px solid var(--paper);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
 }
 
 .lookbook a {
@@ -96,12 +120,16 @@ body:has(.lookbook) {
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  .lookbook a {
+    transition: color .2s ease;
+  }
+
   .lookbook .portrait-image {
     animation: portrait-in .55s var(--ease-out);
   }
 
   .lookbook a svg {
-    transition: translate .3s var(--ease-out);
+    transition: translate .3s var(--ease-out), color .25s ease;
   }
 
   .lookbook a:is(:hover, :focus-visible) svg {

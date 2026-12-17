@@ -19,12 +19,6 @@
   mask-composite: intersect;
 }
 
-[data-project="merkur"] .study-details,
-[data-project="merkur"] .study-details :is(ul, div) {
-  flex-wrap: wrap;
-  gap: .75rem 2vw;
-}
-
 .merkur-intro .study-image {
   aspect-ratio: 4 / 3;
   overflow: hidden;

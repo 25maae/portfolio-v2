@@ -10,9 +10,9 @@ export default function WantedArchivesPage() {
       title={<>Wanted<br />Archives</>}
       coverAlt="Wanted Archives webshop vist på MacBook og iPhone"
     >
-      <section className="study-section wanted-intro">
+      <section className="study-section wanted-intro" aria-labelledby="wanted-intro-heading">
         <div>
-          <h2>Brugeroplevelse og æstetik</h2>
+          <h2 id="wanted-intro-heading">Brugeroplevelse og æstetik</h2>
           <p>{project.description}</p>
         </div>
         <div className="study-image">
@@ -35,9 +35,9 @@ export default function WantedArchivesPage() {
         enlarge
       />
 
-      <section className="study-section wanted-campaign">
+      <section className="study-section wanted-campaign" aria-labelledby="wanted-campaign-heading">
         <div>
-          <h2>Kampagne og kunderejse</h2>
+          <h2 id="wanted-campaign-heading">Kampagne og kunderejse</h2>
           <p>
             Kunderejsen starter på Instagram under @wanted.archives med
             drop-annonceringer, stories og direkte link til webshoppen, så det

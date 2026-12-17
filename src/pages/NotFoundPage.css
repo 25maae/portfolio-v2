@@ -1,0 +1,55 @@
+.not-found {
+  flex: 1;
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: 1.25rem;
+  padding-block: clamp(3rem, 8svh, 7rem);
+  text-transform: none;
+  letter-spacing: -.015em;
+}
+
+.not-found-code {
+  margin: 0;
+  color: var(--muted);
+  font-size: clamp(.75rem, .95vw, 1.5rem);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  font-variant-numeric: tabular-nums;
+}
+
+.not-found h1 {
+  margin: 0 0 0 -.05em;
+  font: 400 clamp(2.4rem, 7vw, 8.5rem)/1 var(--text-font);
+  letter-spacing: -.06em;
+  text-wrap: balance;
+}
+
+.not-found-copy {
+  margin: 0;
+  color: #c5c6c8;
+  font-size: clamp(1rem, 1.4vw, 2.25rem);
+  max-width: 38ch;
+  line-height: 1.5;
+}
+
+.not-found-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .5em;
+  min-height: 44px;
+  margin-top: .5rem;
+  padding-bottom: .15em;
+  border-bottom: 1px solid currentColor;
+  font-size: clamp(1rem, 1.3vw, 2rem);
+}
+
+.not-found-link svg {
+  rotate: -135deg;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .lookbook .not-found-link:is(:hover, :focus-visible) svg {
+    translate: -.18em 0;
+  }
+}

@@ -10,9 +10,9 @@ export default function MerkurPage() {
       title={<>Merkur<br />Andelskasse</>}
       coverAlt="Lilla og hvide visitkort med Merkur Andelskasses nye logo"
     >
-      <section className="study-section merkur-intro">
+      <section className="study-section merkur-intro" aria-labelledby="merkur-intro-heading">
         <div>
-          <h2>En ny visuel retning</h2>
+          <h2 id="merkur-intro-heading">En ny visuel retning</h2>
           <p>{project.description}</p>
           <p className="study-note">{project.note}</p>
         </div>

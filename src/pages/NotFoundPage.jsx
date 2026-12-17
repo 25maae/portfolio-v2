@@ -1,17 +1,20 @@
 import { Link } from "react-router";
+import LinkArrow from "../components/LinkArrow";
+import "./NotFoundPage.css";
 
 function NotFoundPage() {
   return (
-    <div className="page narrow">
-      <p className="eyebrow">404</p>
-      <h1>Siden blev ikke fundet</h1>
-      <p className="lead">
-        Linket peger på en side, der ikke findes i portfolioen.
+    <section className="not-found" aria-labelledby="not-found-heading">
+      <p className="not-found-code" aria-hidden="true">404</p>
+      <h1 id="not-found-heading">Siden blev ikke fundet</h1>
+      <p className="not-found-copy">
+        Linket peger på en side, der ikke længere findes i portfoliet.
       </p>
-      <Link className="button" to="/">
-        Gå til forsiden
+      <Link className="not-found-link" to="/">
+        <LinkArrow />
+        Tilbage til forsiden
       </Link>
-    </div>
+    </section>
   );
 }
 

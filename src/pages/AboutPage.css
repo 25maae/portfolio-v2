@@ -45,7 +45,7 @@
   object-fit: cover;
   object-position: center top;
   translate: -50% 0;
-  filter: grayscale(1) contrast(1.12);
+  filter: grayscale(1) brightness(1.04) contrast(0.96);
 }
 
 .about-portrait figcaption {
@@ -54,6 +54,7 @@
   bottom: 5svh;
   writing-mode: vertical-rl;
   rotate: 180deg;
+  color: var(--muted);
   text-transform: uppercase;
   letter-spacing: .12em;
   font-size: clamp(.65rem, .78vw, 1.5rem);

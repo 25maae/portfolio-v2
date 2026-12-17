@@ -5,9 +5,9 @@ import { appleInsights as project } from "../data/projects";
 export default function AppleInsightsPage() {
   return (
     <CaseStudy project={project} coverAlt="Apple Insights 2026 på startskærmen af en iPhone">
-      <section className="study-section">
+      <section className="study-section" aria-labelledby="apple-intro-heading">
         <div>
-          <h2>Fra Indstillinger til Insights</h2>
+          <h2 id="apple-intro-heading">Fra Indstillinger til Insights</h2>
           <p>{project.description}</p>
           <p className="study-note">{project.note}</p>
         </div>
@@ -29,9 +29,9 @@ export default function AppleInsightsPage() {
         height={900}
       />
 
-      <section className="study-section">
+      <section className="study-section" aria-labelledby="apple-design-heading">
         <div>
-          <h2>Designsystemet</h2>
+          <h2 id="apple-design-heading">Designsystemet</h2>
           <p>
             Vi tog udgangspunkt i Apples designsystem og byggede videre på
             den typografi og de ikoner, du kender fra iOS. Vores egne
