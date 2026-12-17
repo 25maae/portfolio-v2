@@ -411,9 +411,9 @@ export const hoomie = {
       alt: "Hoomies styletile med mørke overflader, farvekodede sektioner, typografi og UI-komponenter.",
     },
     {
-      title: "Informationsarkitektur",
+      title: "Plakat og overblik",
       image: `${import.meta.env.BASE_URL}hoomie-info-attention.svg`,
-      alt: "Overblik over Hoomies informationsarkitektur og opmærksomhedshierarki.",
+      alt: "Præsentationsplakat for Hoomie med visuel forside samt overblik over funktioner, React Router, CRUD og Authentication.",
     },
   ],
 };
