@@ -467,6 +467,79 @@ export const wantedArchives = {
   ],
 };
 
+export const toOel = {
+  slug: "to-oel",
+  category: "Etiketdesign",
+  title: "To Øl",
+  year: "2026",
+  summary: "Etiketter design til To Øl.",
+  description:
+    "To Øl er et dansk bryggeri, der producerer øl af høj kvalitet. Fokus har været at designe etiketter til deres øl, som afspejler deres brandidentitet og værdier. Designet er lavet i Adobe Illustrator.",
+  note: "Dette er ikke et officielt samarbejde med To Øl!",
+  tags: ["Adobe Illustrator", "Brand Identity", "Visual Design", "Mockups"],
+  image: `${import.meta.env.BASE_URL}beer-mockup.svg`,
+  groupImage: `${import.meta.env.BASE_URL}beers-mockup.jpg`,
+  links: [],
+  labels: [
+    {
+      title: "Berliner Weisse",
+      abv: "4 % vol.",
+      caption: "Let og forfriskende med markant syrlighed og noter af citrus og grønne æbler.",
+      image: `${import.meta.env.BASE_URL}to-oel-berliner-label.jpg`,
+      canImage: `${import.meta.env.BASE_URL}to-oel-berliner-can.jpg`,
+      alt: "Etiketdesign for To Øl Berliner Weisse i støvet rosa med marguerit, boblet typografi og bagsideinfo.",
+    },
+    {
+      title: "IPA",
+      abv: "4,7 % vol.",
+      caption: "Sprød og forfriskende IPA med aromaer af grapefrugt, mango og passionsfrugt.",
+      image: `${import.meta.env.BASE_URL}to-oel-ipa-label.jpg`,
+      canImage: `${import.meta.env.BASE_URL}to-oel-ipa-can.jpg`,
+      alt: "Etiketdesign for To Øl IPA i dyb grøn med geometrisk mintgrønt symbol og ren typografi.",
+    },
+    {
+      title: "Triple Bock",
+      abv: "10 % vol.",
+      caption: "Fyldig og kraftfuld med dybe malttoner af karamel, ristet brød og tørret frugt.",
+      image: `${import.meta.env.BASE_URL}to-oel-triple-bock-label.jpg`,
+      canImage: `${import.meta.env.BASE_URL}to-oel-triple-bock-can.jpg`,
+      alt: "Etiketdesign for To Øl Triple Bock i varm okker med bølgede sorte linjer og klassisk serif-typografi.",
+    },
+  ],
+};
+
+export const merkur = {
+  slug: "merkur",
+  category: "Logo og visuel identitet",
+  title: "Merkur Andelskasse",
+  year: "2026",
+  summary: "Redesign af Merkur Andelskasses logo og visuelle identitet.",
+  description:
+    "Merkur Andelskasse er en dansk bank, der fokuserer på bæredygtighed og social ansvarlighed. Fokus har været at redesigne deres logo og visuelle identitet, så det afspejler deres værdier og vision. Designet er lavet i Adobe Illustrator.",
+  note: "Dette er ikke et officielt samarbejde med Merkur Andelskasse!",
+  tags: ["Adobe Illustrator", "Brand Identity", "Visual Design", "Mockups"],
+  image: `${import.meta.env.BASE_URL}merkur-mockup.png`,
+  signImage: `${import.meta.env.BASE_URL}merkur-sign.png`,
+  links: [],
+  identitySteps: [
+    {
+      title: "Logo og symbol",
+      image: `${import.meta.env.BASE_URL}merkur-logo.svg`,
+      alt: "Merkur Andelskasses redesignede logo med vinge- og bladsymbol samt ren typografi.",
+    },
+    {
+      title: "Visitkort",
+      image: `${import.meta.env.BASE_URL}merkur-mockup.png`,
+      alt: "Lilla og hvide visitkort med Merkur Andelskasses nye logo i udfyldt og kontur-variant.",
+    },
+    {
+      title: "Medarbejderkort",
+      image: `${import.meta.env.BASE_URL}merkur-badge.png`,
+      alt: "Medarbejderkort i Merkur Andelskasses blommefarvede profil med det nye kontur-symbol.",
+    },
+  ],
+};
+
 const projects = [
   appleInsights,
   laRouge,
@@ -474,41 +547,8 @@ const projects = [
   mellemrum,
   hoomie,
   wantedArchives,
-  {
-    slug: "to-oel",
-    category: "Etiketdesign",
-    title: "To Øl",
-    year: "2026",
-    summary: "Etiketter design til To Øl.",
-    description:
-      "To Øl er et dansk bryggeri, der producerer øl af høj kvalitet. Fokus har været at designe etiketter til deres øl, som afspejler deres brandidentitet og værdier. Designet er lavet i Adobe Illustrator. Dette er ikke et officielt samarbejde med To Øl!",
-    tags: ["Adobe Illustrator", "Brand Identity", "Visual Design", "Mockups"],
-    image: `${import.meta.env.BASE_URL}beer-mockup.svg`,
-    detailImages: [
-      `${import.meta.env.BASE_URL}beers-mockup.jpg`,
-      `${import.meta.env.BASE_URL}berliner-weisse.svg`,
-      `${import.meta.env.BASE_URL}ipa.svg`,
-      `${import.meta.env.BASE_URL}triple-bock.svg`,
-    ],
-    links: [],
-  },
-  {
-    slug: "merkur",
-    category: "Logo og visuel identitet",
-    title: "Merkur Andelskasse",
-    year: "2026",
-    summary: "Redesign af Merkur Andelskasses logo og visuelle identitet.",
-    description:
-      "Merkur Andelskasse er en dansk bank, der fokuserer på bæredygtighed og social ansvarlighed. Fokus har været at redesigne deres logo og visuelle identitet, så det afspejler deres værdier og vission. Designet er lavet i Adobe Illustrator. Dette er ikke et officielt samarbejde med Merkur Andelskasse!",
-    tags: ["Adobe Illustrator", "Brand Identity", "Visual Design", "Mockups"],
-    image: `${import.meta.env.BASE_URL}merkur-mockup.png`,
-    detailImages: [
-      `${import.meta.env.BASE_URL}merkur-sign.png`,
-      `${import.meta.env.BASE_URL}merkur-badge.png`,
-      `${import.meta.env.BASE_URL}merkur-logo.svg`,
-    ],
-    links: [],
-  },
+  toOel,
+  merkur,
 ];
 
 export default projects;

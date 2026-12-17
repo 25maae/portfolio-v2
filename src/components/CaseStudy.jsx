@@ -73,7 +73,7 @@ export function CaseGallery({ heading, steps, sizes, width, height, enlarge = fa
 }
 
 export default function CaseStudy({ project, title = project.title, coverAlt, label = "Værktøjer", children }) {
-  const [primary, ...resources] = project.links;
+  const [primary, ...resources] = project.links ?? [];
 
   return (
     <article className="study" data-project={project.slug}>
@@ -82,7 +82,7 @@ export default function CaseStudy({ project, title = project.title, coverAlt, la
           <p className="study-meta">{project.category} <span>/</span> {project.year}</p>
           <h1>{title}</h1>
           <p className="study-summary">{project.summary}</p>
-          <ProjectLink link={primary} />
+          {primary && <ProjectLink link={primary} />}
         </div>
         <ProjectImage
           className="study-cover"
@@ -100,16 +100,18 @@ export default function CaseStudy({ project, title = project.title, coverAlt, la
         <ul aria-labelledby="tools-heading">
           {project.tags.map((tool) => <li key={tool}>{tool}</li>)}
         </ul>
-        <div>
-          {resources.map((link) => <ProjectLink key={link.href} link={link} />)}
-        </div>
+        {resources.length > 0 && (
+          <div>
+            {resources.map((link) => <ProjectLink key={link.href} link={link} />)}
+          </div>
+        )}
       </div>
 
       {children}
 
       <nav className="study-end" aria-label="Projektnavigation">
         <Link to="/#projekter"><LinkArrow /> Tilbage til projekter</Link>
-        <ProjectLink link={primary} />
+        {primary && <ProjectLink link={primary} />}
       </nav>
     </article>
   );
