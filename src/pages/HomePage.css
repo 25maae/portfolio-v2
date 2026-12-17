@@ -125,126 +125,109 @@
 
 .case-grid {
   display: grid;
-  grid-template-columns: repeat(12, minmax(0, 1fr));
-  gap: clamp(2.5rem, 5vw, 6rem) 1.6vw;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(2.75rem, 5vw, 6.5rem) clamp(1.25rem, 2.2vw, 3rem);
   align-items: start;
 }
 
 .case-link {
   display: grid;
   align-items: center;
-  gap: .85rem;
+  gap: .9rem 1rem;
   grid-template-columns: 1fr auto;
-}
-
-.case-grid .case-link {
-  grid-column: span 5;
-}
-
-.case-grid .case-link:is(:nth-child(4n + 1), :nth-child(4n)) {
-  grid-column: span 7;
 }
 
 .case-photo {
   overflow: hidden;
-  background: #252629;
-  aspect-ratio: 4 / 3;
+  background: #17181b;
+  aspect-ratio: 16 / 10;
 }
 
 .case-grid .case-photo {
   position: relative;
   grid-column: 1 / -1;
-  aspect-ratio: auto;
-  height: 33vw;
 }
 
 .case-photo img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
-}
-
-/* Frame details of the original mockups in the gallery only. */
-.case-grid :is(
-  [data-project="la-rouge-doccasion"],
-  [data-project="mellemrum"],
-  [data-project="wanted-archives"]
-) img {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  max-width: none;
-  height: auto;
-  aspect-ratio: 4 / 3;
-}
-
-.case-grid [data-project="la-rouge-doccasion"] img {
-  width: 244%;
-  translate: -48.7% -44%;
-}
-
-.case-grid [data-project="mellemrum"] img {
-  width: 290%;
-  translate: -48.7% -40.5%;
-}
-
-.case-grid [data-project="wanted-archives"] img {
-  width: 455%;
-  translate: -32% -40.2%;
+  object-position: center;
 }
 
 .case-photo[data-project="to-oel"] {
-  background: #f6f6f6;
+  background: #f4f4f2;
 }
 
 .case-photo[data-project="to-oel"] img {
-  object-fit: contain;
+  object-fit: cover;
+  object-position: center 52%;
 }
 
 .case-link h3 {
   margin: 0;
-  font: 500 clamp(1rem, 1.5vw, 3rem)/1.1 var(--text-font);
+  font: 500 clamp(1rem, 1.5vw, 3rem)/1.12 var(--text-font);
   color: inherit;
   letter-spacing: -.025em;
   text-transform: none;
 }
 
 .case-grid h3 {
-  font-size: clamp(1.25rem, 1.85vw, 3.75rem);
+  font-size: clamp(1.2rem, 1.65vw, 3.25rem);
 }
 
 .case-caption {
   display: grid;
-  gap: .35rem;
+  grid-template-columns: auto 1fr;
+  align-items: baseline;
+  gap: clamp(.65rem, 1.1vw, 1.5rem);
   text-transform: none;
   letter-spacing: normal;
 }
 
-.case-caption span {
+.case-index {
+  font-size: clamp(.8rem, .95vw, 1.5rem);
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .04em;
+}
+
+.case-meta {
+  display: grid;
+  gap: .25rem;
+}
+
+.case-meta span {
   font-size: clamp(.85rem, 1vw, 1.875rem);
   color: var(--muted);
 }
 
 .case-link svg {
   font-size: 1.35em;
+  color: var(--muted);
+}
+
+.case-link:is(:hover, :focus-visible) svg {
+  color: var(--paper);
 }
 
 .case-list .case-link {
-  grid-template-columns: clamp(60px, 8vw, 160px) 1fr auto;
+  grid-template-columns: clamp(72px, 8.5vw, 170px) 1fr auto;
   padding: clamp(1rem, 1.2vw, 2rem) 0;
   border-top: 1px solid var(--rule);
 }
 
 @media (min-width: 1100px) {
-  .case-grid .case-caption {
+  .case-grid .case-meta {
     grid-template-columns: auto 1fr;
     align-items: baseline;
-    gap: 1.25vw;
+    gap: 1vw;
   }
 }
 
 @media (min-width: 800px) {
-  .case-list .case-caption {
+  .case-list .case-meta {
     grid-template-columns: 1fr 40%;
     align-items: baseline;
   }
@@ -374,25 +357,7 @@
   }
 
   .case-grid {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .case-grid .case-photo {
-    height: auto;
-    aspect-ratio: 4 / 3;
-  }
-
-  .case-grid [data-project="la-rouge-doccasion"] img {
-    translate: -48.7% -42%;
-  }
-
-  .case-grid [data-project="mellemrum"] img {
-    width: 350%;
-  }
-
-  .case-grid [data-project="wanted-archives"] img {
-    translate: -32% -38.5%;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
   }
 }

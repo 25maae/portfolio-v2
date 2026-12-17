@@ -435,7 +435,6 @@ export const wantedArchives = {
     "JavaScript",
   ],
   image: `${import.meta.env.BASE_URL}wanted-mockup.jpg`,
-  galleryImage: `${import.meta.env.BASE_URL}wanted-product-page-mockup.jpg`,
   introImage: `${import.meta.env.BASE_URL}wanted-shop-page-mockup.jpg`,
   instaImage: `${import.meta.env.BASE_URL}wanted-insta-mockup.jpg`,
   links: [

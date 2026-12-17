@@ -47,19 +47,24 @@ function HomePage({ listView, setListView }) {
           </div>
         </div>
         <div className={listView ? "case-list" : "case-grid"}>
-          {projects.map((project) => (
+          {projects.map((project, index) => (
             <Link className="case-link" key={project.slug} to={`/projects/${project.slug}`}>
               <div className="case-photo" data-project={project.slug}>
                 <ProjectImage
-                  src={listView ? project.image : project.galleryImage ?? project.image}
+                  src={project.galleryImage ?? project.image}
                   alt=""
                   loading="lazy"
-                  sizes={listView ? "96px" : "auto, (max-width: 700px) 92vw, 54vw"}
+                  sizes={listView ? "120px" : "(max-width: 700px) 92vw, 46vw"}
                 />
               </div>
               <div className="case-caption">
-                <h3>{project.title}</h3>
-                <span>{project.category ?? project.year}</span>
+                <span className="case-index" aria-hidden="true">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <div className="case-meta">
+                  <h3>{project.title}</h3>
+                  <span>{project.category ?? project.year}</span>
+                </div>
               </div>
               <LinkArrow />
             </Link>
