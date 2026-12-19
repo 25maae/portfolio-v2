@@ -479,6 +479,10 @@ html:has(.study-zoom[open]) {
   padding-block: clamp(1.5rem, 3vw, 5rem);
 }
 
+.study-end .back-to-top {
+  margin-left: auto;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .study-cover {
     animation: portrait-in .55s var(--ease-out);

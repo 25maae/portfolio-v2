@@ -274,10 +274,10 @@ export default function CaseStudy({ project, title = project.title, coverAlt, la
       {children}
 
       <nav className="study-end" aria-label="Projektnavigation">
+        {primary && <ProjectLink link={primary} />}
         <a className="back-to-top" href="#top" onClick={handleScrollTop}>
           Til toppen <LinkArrow />
         </a>
-        {primary && <ProjectLink link={primary} />}
       </nav>
     </article>
   );
