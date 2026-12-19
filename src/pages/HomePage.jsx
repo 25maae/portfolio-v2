@@ -1,3 +1,4 @@
+import { useRef } from "react";
 import { Link } from "react-router";
 import { useLenis } from "/utils/lenis";
 import LinkArrow from "../components/LinkArrow";
@@ -7,7 +8,14 @@ import portraitSmall from "../images/portrait-home-768.webp";
 import "./HomePage.css";
 
 function HomePage({ listView, setListView }) {
-  const lenis = useLenis();
+  const coverRef = useRef(null);
+  const lenis = useLenis(({ scroll }) => {
+    const cover = coverRef.current;
+    if (!cover) return;
+    const height = cover.offsetHeight || 1;
+    const progress = Math.min(1, Math.max(0, scroll / height));
+    cover.style.setProperty("--hero-scroll", progress.toFixed(4));
+  });
 
   function handleScrollTop(event) {
     event.preventDefault();
@@ -21,12 +29,21 @@ function HomePage({ listView, setListView }) {
 
   return (
     <>
-      <section className="cover" aria-label="Introduktion">
+      <section className="cover" ref={coverRef} aria-label="Introduktion">
         <h1 aria-label="Martin Hammerum Ærensgaard">
           <span>Martin</span>
           <span>Ærensgaard</span>
         </h1>
         <div className="portrait" aria-hidden="true">
+          <svg className="portrait-filter-defs" aria-hidden="true" focusable="false">
+            <defs>
+              <filter id="portrait-solid" colorInterpolationFilters="sRGB">
+                <feComponentTransfer>
+                  <feFuncA type="linear" slope="3.5" intercept="-0.4" />
+                </feComponentTransfer>
+              </filter>
+            </defs>
+          </svg>
           <img
             className="portrait-image"
             src={`${import.meta.env.BASE_URL}portrait-lossless.webp`}
